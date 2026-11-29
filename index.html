@@ -28,7 +28,7 @@
 </script>
 <meta name="robots" content="noindex, nofollow">
 <title>Mission $10M</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101828'/%3E%3Cpath d='M12 44L26 30l10 8 16-20' fill='none' stroke='%233ecb63' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='52' cy='18' r='4.5' fill='%233ecb63'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1d20'/%3E%3Cpath d='M12 44L26 30l10 8 16-20' fill='none' stroke='%23e05be6' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='52' cy='18' r='5' fill='%233fc1dc'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,7 +75,7 @@
     font-family:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
     font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
   a{color:inherit}
-  .wrap{max-width:1180px;margin:0 auto;padding:26px 20px 80px;
+  .wrap{max-width:1760px;margin:0 auto;padding:26px 28px 80px;
     padding-top:calc(26px + env(safe-area-inset-top))}   /* notch/Dynamic Island clearance in standalone */
   .tnum{font-variant-numeric:tabular-nums}
   /* cockpit look: B612 (avionics face) for figures, labels and period buttons */
@@ -94,13 +94,16 @@
   .themebtn:hover{background:var(--surface-2)}
   .themebtn svg{width:15px;height:15px;display:block}
 
-  .tabbar{position:sticky;top:0;z-index:40;display:flex;gap:4px;margin:0 0 20px;padding:5px;
-    background:color-mix(in srgb, var(--surface) 82%, transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-    border:1px solid var(--border);border-radius:6px;box-shadow:var(--shadow);width:fit-content}
-  .tabbar button{border:0;background:none;color:var(--muted);font:inherit;font-size:13.5px;font-weight:650;
-    padding:8px 18px;border-radius:4px;cursor:pointer;transition:background .12s,color .12s}
+  /* cockpit look: flat tab row with a cyan underline, full width, sticky */
+  .tabbar{position:sticky;top:0;z-index:40;display:flex;gap:2px;margin:0 0 20px;padding:0;
+    background:color-mix(in srgb, var(--plane) 90%, transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border:0;border-bottom:1px solid var(--border);border-radius:0;box-shadow:none;width:100%;
+    overflow-x:auto;scrollbar-width:none}   /* narrow tablets: swipe instead of wrapping */
+  .tabbar::-webkit-scrollbar{display:none}
+  .tabbar button{border:0;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;
+    padding:12px 16px;border-radius:0;cursor:pointer;transition:color .12s,box-shadow .12s;white-space:nowrap;flex:none}
   .tabbar button:hover{color:var(--ink)}
-  .tabbar button.on{background:var(--accent);color:#fff}
+  .tabbar button.on{background:none;color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
   [data-tab]:not(.tabon){display:none!important}   /* .tabon keeps the element's own display */
 
   .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:20px}
@@ -167,6 +170,7 @@
   .co.sec{--brand:var(--down)}
   :root[data-theme="dark"] .co.sec{--brand:var(--down)}
   .feed .co{margin-bottom:5px}
+  #nextcat .co{flex:none}   /* the label truncates, never the ticker chip */
   .tkr{font-weight:700;font-size:11px;padding:1px 6px;border-radius:4px;color:#fff;vertical-align:middle}
   .shortbadge{font-weight:700;font-size:9px;letter-spacing:.04em;padding:1px 5px;border-radius:4px;color:#fff;background:#c0392b;vertical-align:middle;margin-left:4px}
   .tkr.neutral{background:var(--chip);color:var(--chip-ink)}
@@ -475,7 +479,13 @@
     .sfb button{padding:7px 10px}
     .sfstatus{margin-left:0}
     .sd-ranges button{padding:6px 11px}
-    header.top{margin-bottom:14px}
+    header.top{margin-bottom:14px;flex-wrap:nowrap;align-items:flex-start}
+    header.top>div:first-child{min-width:0}
+    header.top>div:last-child{flex:none}
+    /* period buttons + dropdown stay one row; swipe if a custom range adds date fields */
+    .pbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+    .pbar::-webkit-scrollbar{display:none}
+    .pbar>*{flex:none}
     /* period bar stays on top while the portfolio scrolls */
     .pbar{position:sticky;top:0;z-index:45;margin:0 -12px 12px;padding:8px 12px;background:var(--plane);
       /* sticky stops at .wrap's top padding — the shadow fills that strip so nothing shows above */
@@ -487,6 +497,10 @@
      neu installiertes Icon (default, Inset oben = 0) -> 6px über dem Home-Indicator */
   @media(max-width:640px) and (display-mode: standalone){
     .bottomnav{bottom:calc(6px + max(0px, env(safe-area-inset-bottom) - env(safe-area-inset-top)))}
+  }
+  @media(min-width:861px) and (max-width:1180px){
+    .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .tile.hero{grid-column:span 2}
   }
   @media(max-width:860px){
     .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}

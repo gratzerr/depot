@@ -68,6 +68,9 @@
   "l": "hsl(4 72% 31%)",
   "src": "https://assets.parqet.com/logos/isin/US00724F1012?format=png&size=64"
  },
+ "ADVE.ST": {
+  "src": "https://assets.parqet.com/logos/isin/SE0006219473?format=png&size=64"
+ },
  "AMPX": {
   "d": "hsl(4 74% 71%)",
   "l": "hsl(4 67% 31%)",
@@ -624,6 +627,9 @@
   "d": "hsl(303 63% 71%)",
   "l": "hsl(303 57% 31%)",
   "src": "https://assets.parqet.com/logos/symbol/SRPT?format=png&size=64"
+ },
+ "SSH1V.F": {
+  "src": "https://assets.parqet.com/logos/isin/FI0009008270?format=png&size=64"
  },
  "SWF.F": {
   "d": "hsl(49 85% 71%)",

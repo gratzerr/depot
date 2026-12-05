@@ -67,6 +67,23 @@
    "value": 0
   },
   {
+   "pid": "pp_SSH1V.F",
+   "ticker": "SSH1V.F",
+   "name": "Ssh Communications Security",
+   "assetType": "security",
+   "thesis": "",
+   "ySym": "SSH1V.F",
+   "gquery": "Ssh Communications Security",
+   "links": {
+    "stocktwits": "https://stocktwits.com/symbol/SSH1V.F",
+    "x": "https://x.com/search?q=%24SSH1V.F&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=SSH1V.F"
+   },
+   "shares": 0,
+   "price": 0,
+   "value": 0
+  },
+  {
    "pid": "pp_OSS280121C00005000",
    "ticker": "OSS",
    "assetType": "option",

@@ -439,6 +439,10 @@ IV_CAL={"ABVX270319C00120000":("2026-11-24",0.751),
         # OSS 4.42 -> 92.5 % (IBKR-Anzeige 91.7 %); Yahoo-Kette lag bei 96.5 % (1.66)
         "OSS280121C00005000":("2026-11-27",0.925)}
 IV_BETA=0.0
+# Yahoo-Symbol fuer PP-Ticker, die Yahoo nicht kennt
+YF_ALIAS={"SSH1V.F":"SSH1V.HE"}
+ISIN_SFX={"FI":".HE","SE":".ST","NO":".OL","DK":".CO","DE":".DE","FR":".PA","NL":".AS",
+          "IT":".MI","ES":".MC","CH":".SW","GB":".L","AT":".VI","BE":".BR"}
 
 def _bs(S,K,T,r,v,call=True):
     """Black-Scholes-Preis einer europaeischen Option (ohne Dividende)."""
@@ -580,7 +584,15 @@ def live_overlay():
                         "prev":PREV.get(si) or c0.get("prev"),"hist":hist,"ivh":ivh}; oq_dirty=True
                 pairs=sorted(hist.items())   # ALLE Tage -> die Wertreihe bekommt echte Schlusskurse
             else:
-                h2=yf.Ticker(tk).history(period="10d")["Close"]
+                # PP-Ticker mit Frankfurt-Suffix (.F) kennt Yahoo oft nicht (SSH1V.F leer,
+                # Kurs 0, Position fehlte im Depot, 2026-12-05): erst Alias, dann die
+                # Heimatboerse laut ISIN-Land probieren — Kurs bleibt in Wertpapierwaehrung
+                ytk=YF_ALIAS.get(tk,tk)
+                h2=yf.Ticker(ytk).history(period="10d")["Close"].dropna()
+                if h2.empty and tk.endswith(".F"):
+                    sfx=ISIN_SFX.get((SEC[si]["isin"] or "")[:2])
+                    if sfx:
+                        h2=yf.Ticker(tk[:-2]+sfx).history(period="10d")["Close"].dropna()
                 pairs=[(idx.strftime("%Y-%m-%d"), float(px)) for idx,px in h2.items()]
                 pv=[p for d,p in sorted(pairs) if d<eff and p>0]
                 if pv: PREV[si]=pv[-1]

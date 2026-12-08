@@ -2,6 +2,13 @@
  "ticker": "NBIS",
  "news": [
   {
+   "date": "2026-12-08",
+   "headline": "Cloudflare and Nebius Partner to Simplify and Secure AI Production for Enterprises",
+   "source": "Cloudflare / SiliconANGLE",
+   "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-and-nebius-partner-to-simplify-and-secure-ai-production-for-enterprises/",
+   "summary": "Cloudflare and Nebius announced a partnership that bundles Cloudflare's security and networking services with workloads running on the Nebius AI cloud, so enterprises can take AI applications into production without stitching the pieces together themselves. Cloudflare shares rose about 6% on the news; for Nebius it adds an enterprise distribution channel beyond its large AI-lab contracts."
+  },
+  {
    "date": "2026-12-07",
    "headline": "Nebius adds ex-Vantage duo to data center leadership team",
    "source": "Data Center Dynamics",
@@ -49,13 +56,6 @@
    "source": "Benzinga",
    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63838066/nebius-group-stock-is-surging-thursday-whats-going-on",
    "summary": "Nebius shares jumped roughly 12% intraday to about $114 after Rosenblatt reiterated its Buy rating and $304 target, with the rally also tied to Jane Street's newly disclosed 5.8% passive stake. The move extends an ~18% one-week rebound from the Nov 25 low."
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Nebius at UBS tech conference: growth outpaces stock as capex rises",
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/transcripts/nebius-at-ubs-tech-conference-growth-outpaces-stock-as-capex-rises-93CH-5062267",
-   "summary": "At the UBS tech conference, management reiterated 2027 revenue guidance of $12-13B (about 4x 2026) and said it plans to add about 1GW of capacity in 2027, roughly half at its own sites. Customer prepayments and asset-backed financing should cover 75-85% of the $40-45B capex, with pre-tax breakeven targeted for Q4 2027."
   }
  ],
  "catalysts": [
@@ -102,5 +102,5 @@
    "confirmed": true
   }
  ],
- "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. The stock has whipsawed since its $75.60 low on Nov 25: up ~13% to about $115 on Dec 3 (Rosenblatt Buy, new reseller channels), down 11.5% to $101.65 on Dec 4 after a WSJ report that OpenAI's revenue run-rate stalled, and down another ~8% on Monday Dec 7 to about $93.50 (roughly 22% lower over the month) as data-center delays, funding questions and a Bloomberg Intelligence ~40% cut to its neocloud spending forecast hit the whole group. Management's counter-argument is funding by customers: it expects $17-20B of prepayments in 2027 which, with asset-backed debt, should cover 75-85% of the $40-45B capex behind its $12-13B 2027 revenue target; the Nasdaq-100 annual reconstitution announcement around Dec 11 is the next near-term event."
+ "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. The stock has whipsawed since its $75.60 low on Nov 25: up ~13% to about $115 on Dec 3 (Rosenblatt Buy, new reseller channels), down 11.5% to $101.65 on Dec 4 after a WSJ report that OpenAI's revenue run-rate stalled, and down another ~8% on Monday Dec 7 to about $93.50 (roughly 22% lower over the month) as data-center delays, funding questions and a Bloomberg Intelligence ~40% cut to its neocloud spending forecast hit the whole group. Management's counter-argument is funding by customers: it expects $17-20B of prepayments in 2027 which, with asset-backed debt, should cover 75-85% of the $40-45B capex behind its $12-13B 2027 revenue target; on Dec 8 it added an enterprise channel through a Cloudflare partnership that packages Cloudflare security with Nebius AI-cloud workloads. The Nasdaq-100 annual reconstitution announcement around Dec 11 is the next near-term event."
 }

@@ -13,7 +13,7 @@
    "headline": "Why is Nebius stock sliding today?",
    "source": "Investing.com",
    "url": "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5074030",
-   "summary": "Nebius reversed early gains and fell about 3.4% to roughly $90.50 in Tuesday morning trading (session range about $89.4-96.6) even as the S&P 500 and Nasdaq rose, with the Cloudflare partnership failing to offset the sector spending-forecast cut and funding worries. That follows Monday's close of $93.71, down from $101.65 on Friday."
+   "summary": "Nebius reversed early gains on Tuesday (session range about $89.4-96.6) even as the S&P 500 and Nasdaq rose, with the Cloudflare partnership failing to offset the sector spending-forecast cut and funding worries. It recovered part of the drop to close at $92.54, down about 1.2% from Monday's $93.71 and well below the $101.65 close on Friday."
   },
   {
    "date": "2026-12-08",
@@ -21,6 +21,13 @@
    "source": "Cloudflare / SiliconANGLE",
    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-and-nebius-partner-to-simplify-and-secure-ai-production-for-enterprises/",
    "summary": "Cloudflare and Nebius announced a partnership that bundles Cloudflare's security and networking services with workloads running on the Nebius AI cloud, so enterprises can take AI applications into production without stitching the pieces together themselves. Cloudflare shares rose about 6% on the news; for Nebius it adds an enterprise distribution channel beyond its large AI-lab contracts."
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Nebius outlines financing strategy for $40–45 billion in 2027 CAPEX",
+   "source": "Blockspace Media",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWNucHVJZ295R1BLZmxia0hHZmRlbzl3bThkdTNybjBlcktBZ1NQNG5TTHBrTGpJeVJTeXRZbXYzaXhYY19OMWVjSk9Qd1E2SU9tdXhEMU1iNDRpU3ZGMEZ1bHdkU1hwM1RCX09ONEhXZjBVbjRVSnFwTlMtaElmR2p4RDdiMWdkc1FiVzJzZi1OUlRiREFuVDl2alliWTQ?oc=5",
+   "summary": "Nebius laid out how it intends to pay for the 2027 build-out: $17-20B of customer prepayments (up from about $10B committed in 2026) plus a planned $10-15B of asset-backed financing on investment-grade contracts, together covering 75-85% of the $40-45B capex. Management expects to reach pre-tax breakeven in Q4 2027, after financing costs; the remaining gap would come from its ~$7.4B cash and new capital."
   },
   {
    "date": "2026-12-07",
@@ -38,24 +45,10 @@
   },
   {
    "date": "2026-12-07",
-   "headline": "Nebius expects $17 billion to $20 billion of customer prepayments to fund 2027 buildout",
-   "source": "Blockspace Media",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZVZaM1FxcGRPa0dPNnlnWTF4X0JIcnotNUJxaE5uRER4ZXh0aUZoT19sd3pjZVdVX2ZOUGtGWHFadHN6NEY5M2U4OGV1dUJwLUhEU2ZiOEpPdTFib0VPX25yRDlOaVBiQWZnalhSaDNkTUhKUWRqU2xlRElpc3gxeQ?oc=5",
-   "summary": "Nebius expects customer prepayments to rise from about $10B committed in 2026 to $17-20B in 2027; together with asset-backed loans on investment-grade contracts they should cover 75-85% of the planned $40-45B 2027 capex. The remaining gap of roughly $6-11B would come from its ~$7.4B cash and new capital."
-  },
-  {
-   "date": "2026-12-07",
    "headline": "Nebius Group Stock Tumbles on Data Center Delays and Funding Concerns—What's Next?",
    "source": "Benzinga",
    "url": "https://www.benzinga.com/markets/tech/26/12/63919249/nebius-group-stock-tumbles-on-data-center-delays-and-funding-concerns-whats-next",
    "summary": "Nebius fell about 8% on Monday to roughly $93.50 (from a $101.65 Friday close) as OpenAI revenue worries, delays at Microsoft-linked data-center projects, a $3B CoreWeave share sale and questions over funding the 2027 build-out weighed on the group. The stock is down about 22% over the past month, and Baird and BofA had trimmed targets over the data-center delays."
-  },
-  {
-   "date": "2026-12-05",
-   "headline": "Nebius is selling capacity into late 2027, asking customers for up to 50% prepayment and testing auction pricing, says CEO Arkady Volozh",
-   "source": "Dealroom",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTklyOVQxUDhTYXhYc1JsZWdsNDh1QVNRb0N2bU4xQ2E2anN5TlV5cmNGb1U4Q0xTajJpdW9IVjBFTlVjY3duRGc3V1lSSXhnclJqenBpOWNhYUVpRHB3NzFLZWNaY3QzSGdnUklwcEFpRVFoX1lUdGpLRG5iY25ENmNBcmc3VGRvb2JZU2Fxa19mTEdfdjlEVTdYcUFJTERYVmQ3UC0xcnhRbHFvVEpHb1I2d1dYb1pIN0FjWjdCMzhBZ1UtRVJOLVUxaW54U1lONTZjUzZxVTVwQUQ2anBmNWRGUDA4d25jZk9uNHN2MU5xRy1UTmxGZFZnaw?oc=5",
-   "summary": "CEO Arkady Volozh said Nebius is already selling capacity deliverable into late 2027, asking customers for prepayments of up to 50% and using auctions to price part of its supply. It supports management's case that most of the 2027 build-out can be funded by customers rather than new equity."
   }
  ],
  "catalysts": [
@@ -91,6 +84,12 @@
   },
   {
    "when": "Q4 2027",
+   "label": "Pre-tax breakeven target",
+   "detail": "Management expects to reach pre-tax breakeven in Q4 2027, after financing costs and assuming a five-year depreciation life for compute, on $12-13B of 2027 revenue.",
+   "confirmed": false
+  },
+  {
+   "when": "Q4 2027",
    "label": "NEOM Oxagon capacity (up to 50MW)",
    "detail": "Phased go-live from Q4 2027 under a preliminary HUMAIN/DataVolt framework; a binding offtake agreement is still pending.",
    "confirmed": false
@@ -102,5 +101,5 @@
    "confirmed": true
   }
  ],
- "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. The stock has whipsawed since its $75.60 low on Nov 25: up ~13% to about $115 on Dec 3 (Rosenblatt Buy, new reseller channels), down 11.5% to $101.65 on Dec 4 after a WSJ report that OpenAI's revenue run-rate stalled, and down another ~8% on Monday Dec 7 to $93.71 (roughly 22% lower over the month) as data-center delays, funding questions and a Bloomberg Intelligence ~40% cut to its neocloud spending forecast hit the whole group. Management's counter-argument is funding by customers: it expects $17-20B of prepayments in 2027 which, with asset-backed debt, should cover 75-85% of the $40-45B capex behind its $12-13B 2027 revenue target; on Dec 8 it added an enterprise channel through a Cloudflare partnership that packages Cloudflare security with Nebius AI-cloud workloads. The partnership did not stop the slide: the stock traded down to about $90 on Dec 8 and a new Sell rating from TQP Research on Dec 9 questioned free cash flow under the 2027 capex plan. The Nasdaq-100 annual reconstitution announcement around Dec 11 is the next near-term event."
+ "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. The stock has whipsawed since its $75.60 low on Nov 25: up ~13% to about $115 on Dec 3 (Rosenblatt Buy, new reseller channels), down 11.5% to $101.65 on Dec 4 after a WSJ report that OpenAI's revenue run-rate stalled, and down another ~8% on Monday Dec 7 to $93.71 (roughly 22% lower over the month) as data-center delays, funding questions and a Bloomberg Intelligence ~40% cut to its neocloud spending forecast hit the whole group. Management's counter-argument is funding by customers: it expects $17-20B of prepayments in 2027 which, with asset-backed debt, should cover 75-85% of the $40-45B capex behind its $12-13B 2027 revenue target; on Dec 8 it added an enterprise channel through a Cloudflare partnership that packages Cloudflare security with Nebius AI-cloud workloads. The partnership did not stop the slide: the stock traded down to about $90 intraday on Dec 8 before closing at $92.54 (-1.2%), and a new Sell rating from TQP Research on Dec 9 questioned free cash flow under the 2027 capex plan. Management also specified $10-15B of planned asset-backed financing and a pre-tax breakeven target of Q4 2027. The Nasdaq-100 annual reconstitution announcement around Dec 11 is the next near-term event."
 }

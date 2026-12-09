@@ -2,6 +2,13 @@
  "ticker": "SSH1V.F",
  "news": [
   {
+   "date": "2026-12-08",
+   "headline": "The quantum alarm that made cyber stocks surge – who actually benefits?",
+   "source": "Inderes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWJTT1JyYkxmUkZISTB3ZDctVjNhd2VzNVpELWRSZ25DeFc2NnBNSm5TQzVwcl9Jck9HN3R2R2R1NWFRaVJDZ3A5TXlZT2tnc0tKUTNQY2s1dmk1VVdhSjBOaTMwOVZuUHIza25GZUsyeFZvamhzTWowZlV2R1B0Zm5hTXFlRE1RaWlvYVBtOWRSRmlEa1pEeU1jZkZGUXJSR1E?oc=5",
+   "summary": "Inderes examines which listed cybersecurity companies genuinely stand to gain from last week's US call to accelerate post-quantum migration, after the warning sent the whole sector sharply higher. SSH, which closed at EUR 2.66 in Helsinki on Dec 7 (up from about EUR 2.25 before the warning), is among the few Nordic names with quantum-safe products already on the market."
+  },
+  {
    "date": "2026-12-07",
    "headline": "Share subscriptions with SSH Communications Security's stock options",
    "source": "SSH stock exchange release / 6ix",
@@ -28,13 +35,6 @@
    "source": "Inderes / Modular Finance",
    "url": "https://www.inderes.fi/en/releases/ssh-communications-security-oyj-managers-transactions-108",
    "summary": "New CEO Lars Bell reported further open-market purchases of SSH shares on Nasdaq Helsinki on Nov 23-24 at about EUR 1.75-1.76. It is his third purchase notice in November, after buys around EUR 1.85 (Nov 11-12) and EUR 1.79 (Nov 18-19)."
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "SSH Communications Security Oyj - Managers' Transactions",
-   "source": "Inderes / Modular Finance",
-   "url": "https://www.inderes.fi/en/releases/ssh-communications-security-oyj-managers-transactions-107",
-   "summary": "CEO Lars Bell bought SSH shares on Nov 18-19 at a volume-weighted average price of EUR 1.792. The repeated insider buying comes as the stock trades well below its mid-year level of about EUR 2.2."
   },
   {
    "date": "2026-11-12",
@@ -77,5 +77,5 @@
    "confirmed": true
   }
  ],
- "pulse": "SSH is mid-transition from license/maintenance to subscription: Q3 subscription ARR grew 23.6% to EUR 15.7M while total sales rose only 5.3%, and after the September profit warning (slipped large orders) 2026 EBITDA is guided negative, improving in H2, with sales growth and positive operating cash flow intact. The stock jumped about 20% in early December after a joint US government/Big Tech call to accelerate post-quantum migration (NSA: 'immediately accelerate'), a theme Redeye ties directly to SSH's NQX and Tectia quantum-safe products; this comes after new CEO Lars Bell bought shares in the open market three times in November at about EUR 1.75-1.86. The final hybrid note redemption on Dec 15 cleans up the balance sheet, and the next hard checkpoint is the FY2026 bulletin on Feb 18, 2027, where Q4 should show whether the delayed orders converted into ARR."
+ "pulse": "SSH is mid-transition from license/maintenance to subscription: Q3 subscription ARR grew 23.6% to EUR 15.7M while total sales rose only 5.3%, and after the September profit warning (slipped large orders) 2026 EBITDA is guided negative, improving in H2, with sales growth and positive operating cash flow intact. The stock jumped about 20% in early December after a joint US government/Big Tech call to accelerate post-quantum migration (NSA: 'immediately accelerate'), a theme Redeye ties directly to SSH's NQX and Tectia quantum-safe products; the shares have held the gain, closing at EUR 2.66 on Dec 7, and this comes after new CEO Lars Bell bought shares in the open market three times in November at about EUR 1.75-1.86. The final hybrid note redemption on Dec 15 cleans up the balance sheet, and the next hard checkpoint is the FY2026 bulletin on Feb 18, 2027, where Q4 should show whether the delayed orders converted into ARR."
 }

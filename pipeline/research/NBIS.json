@@ -2,6 +2,20 @@
  "ticker": "NBIS",
  "news": [
   {
+   "date": "2026-12-09",
+   "headline": "Nebius Stock: Cloudflare Delivery Deal Meets a Sell Rating That Questions the Cash Flow",
+   "source": "ad-hoc-news.de",
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nebius-stock-cloudflare-delivery-deal-meets-a-sell-rating-that-questions-the-cash-flow/70658401",
+   "summary": "Nebius slipped about 3.4% in European trading on Wednesday as TQP Research initiated a Sell rating built around a negative free-cash-flow scenario for the $40-45B 2027 build-out. The note landed a day after the Cloudflare deal, which came without disclosed pricing, revenue commitments or a delivery date."
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Why is Nebius stock sliding today?",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5074030",
+   "summary": "Nebius reversed early gains and fell about 3.4% to roughly $90.50 in Tuesday morning trading (session range about $89.4-96.6) even as the S&P 500 and Nasdaq rose, with the Cloudflare partnership failing to offset the sector spending-forecast cut and funding worries. That follows Monday's close of $93.71, down from $101.65 on Friday."
+  },
+  {
    "date": "2026-12-08",
    "headline": "Cloudflare and Nebius Partner to Simplify and Secure AI Production for Enterprises",
    "source": "Cloudflare / SiliconANGLE",
@@ -42,20 +56,6 @@
    "source": "Dealroom",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTklyOVQxUDhTYXhYc1JsZWdsNDh1QVNRb0N2bU4xQ2E2anN5TlV5cmNGb1U4Q0xTajJpdW9IVjBFTlVjY3duRGc3V1lSSXhnclJqenBpOWNhYUVpRHB3NzFLZWNaY3QzSGdnUklwcEFpRVFoX1lUdGpLRG5iY25ENmNBcmc3VGRvb2JZU2Fxa19mTEdfdjlEVTdYcUFJTERYVmQ3UC0xcnhRbHFvVEpHb1I2d1dYb1pIN0FjWjdCMzhBZ1UtRVJOLVUxaW54U1lONTZjUzZxVTVwQUQ2anBmNWRGUDA4d25jZk9uNHN2MU5xRy1UTmxGZFZnaw?oc=5",
    "summary": "CEO Arkady Volozh said Nebius is already selling capacity deliverable into late 2027, asking customers for prepayments of up to 50% and using auctions to price part of its supply. It supports management's case that most of the 2027 build-out can be funded by customers rather than new equity."
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Nebius Stocks Tumble 11.89% as Neocloud Selloff Deepens on OpenAI Report",
-   "source": "GuruFocus / Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stocks-tumble-11-89-183558730.html",
-   "summary": "Nebius fell about 11.5% to close at $101.65 on Dec 4, wiping out the prior day's rally, after a Wall Street Journal report that OpenAI ended November at about $50B annualized revenue, flat over two months and roughly 20% below its internal Q4 target. CoreWeave and IREN also slid as investors sold the whole neocloud group amid a 2%+ Nasdaq decline."
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "Nebius Group Stock Is Surging Thursday: What's Going On?",
-   "source": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63838066/nebius-group-stock-is-surging-thursday-whats-going-on",
-   "summary": "Nebius shares jumped roughly 12% intraday to about $114 after Rosenblatt reiterated its Buy rating and $304 target, with the rally also tied to Jane Street's newly disclosed 5.8% passive stake. The move extends an ~18% one-week rebound from the Nov 25 low."
   }
  ],
  "catalysts": [
@@ -102,5 +102,5 @@
    "confirmed": true
   }
  ],
- "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. The stock has whipsawed since its $75.60 low on Nov 25: up ~13% to about $115 on Dec 3 (Rosenblatt Buy, new reseller channels), down 11.5% to $101.65 on Dec 4 after a WSJ report that OpenAI's revenue run-rate stalled, and down another ~8% on Monday Dec 7 to about $93.50 (roughly 22% lower over the month) as data-center delays, funding questions and a Bloomberg Intelligence ~40% cut to its neocloud spending forecast hit the whole group. Management's counter-argument is funding by customers: it expects $17-20B of prepayments in 2027 which, with asset-backed debt, should cover 75-85% of the $40-45B capex behind its $12-13B 2027 revenue target; on Dec 8 it added an enterprise channel through a Cloudflare partnership that packages Cloudflare security with Nebius AI-cloud workloads. The Nasdaq-100 annual reconstitution announcement around Dec 11 is the next near-term event."
+ "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. The stock has whipsawed since its $75.60 low on Nov 25: up ~13% to about $115 on Dec 3 (Rosenblatt Buy, new reseller channels), down 11.5% to $101.65 on Dec 4 after a WSJ report that OpenAI's revenue run-rate stalled, and down another ~8% on Monday Dec 7 to $93.71 (roughly 22% lower over the month) as data-center delays, funding questions and a Bloomberg Intelligence ~40% cut to its neocloud spending forecast hit the whole group. Management's counter-argument is funding by customers: it expects $17-20B of prepayments in 2027 which, with asset-backed debt, should cover 75-85% of the $40-45B capex behind its $12-13B 2027 revenue target; on Dec 8 it added an enterprise channel through a Cloudflare partnership that packages Cloudflare security with Nebius AI-cloud workloads. The partnership did not stop the slide: the stock traded down to about $90 on Dec 8 and a new Sell rating from TQP Research on Dec 9 questioned free cash flow under the 2027 capex plan. The Nasdaq-100 annual reconstitution announcement around Dec 11 is the next near-term event."
 }

@@ -67,17 +67,17 @@
    "value": 0
   },
   {
-   "pid": "pp_SSH1V.F",
-   "ticker": "SSH1V.F",
-   "name": "Ssh Communications Security",
+   "pid": "pp_NVDA",
+   "ticker": "NVDA",
+   "name": "Nvidia Corp",
    "assetType": "security",
    "thesis": "",
-   "ySym": "SSH1V.F",
-   "gquery": "Ssh Communications Security",
+   "ySym": "NVDA",
+   "gquery": "Nvidia Corp",
    "links": {
-    "stocktwits": "https://stocktwits.com/symbol/SSH1V.F",
-    "x": "https://x.com/search?q=%24SSH1V.F&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=SSH1V.F"
+    "stocktwits": "https://stocktwits.com/symbol/NVDA",
+    "x": "https://x.com/search?q=%24NVDA&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=NVDA"
    },
    "shares": 0,
    "price": 0,

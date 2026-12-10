@@ -67,23 +67,6 @@
    "value": 0
   },
   {
-   "pid": "pp_NVDA",
-   "ticker": "NVDA",
-   "name": "Nvidia Corp",
-   "assetType": "security",
-   "thesis": "",
-   "ySym": "NVDA",
-   "gquery": "Nvidia Corp",
-   "links": {
-    "stocktwits": "https://stocktwits.com/symbol/NVDA",
-    "x": "https://x.com/search?q=%24NVDA&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=NVDA"
-   },
-   "shares": 0,
-   "price": 0,
-   "value": 0
-  },
-  {
    "pid": "pp_OSS280121C00005000",
    "ticker": "OSS",
    "assetType": "option",

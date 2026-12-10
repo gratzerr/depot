@@ -461,7 +461,9 @@
   "src": "https://assets.parqet.com/logos/isin/KYG6683N1034?format=png&size=64"
  },
  "NVDA": {
-  "src": "https://assets.parqet.com/logos/isin/US67066G1040?format=png&size=64"
+  "d": "hsl(82 85% 71%)",
+  "l": "hsl(82 72% 31%)",
+  "src": "file:NVDA.png:1607"
  },
  "NVO": {
   "d": "hsl(225 85% 71%)",

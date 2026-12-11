@@ -3,6 +3,13 @@
  "news": [
   {
    "date": "2026-12-10",
+   "headline": "Forgent Power Solutions sets 2027 annual meeting for Jan. 28 and files annual report to shareholders",
+   "source": "SEC / StreetInsider / Kalkine",
+   "url": "https://news.google.com/rss/search?q=Forgent+Power+Solutions+annual+meeting+Jan+28",
+   "summary": "Forgent filed its proxy materials and annual report to shareholders (Form ARS for the fiscal year ended June 30) and scheduled its first annual meeting as a public company for January 28, 2027. It is a routine governance step with no change to guidance."
+  },
+  {
+   "date": "2026-12-10",
    "headline": "Forgent Power Stock: Not Bulletproof, But This Stock Still Deserves Better",
    "source": "Seeking Alpha",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFFmMWxIRXFkejlWd3JqeVlnRncwd2llUTFYWWV5WjJxS2JxYlNYajhuNGhwU29OMWlvcXpGeUFvS05XTjdkbXUzMEZHYjcwSFFDZndWb2stTDNfbmZzek5vYzdzRkdGZkFJY1hCLXhpVzEwWFBlMzZrckJVVGNNSFlPZGJmakJqVjJWbkpZMHlDaHppelpuenlfMnZ2RXo3VFNaYVVMWjdteEJa?oc=5",
@@ -42,16 +49,15 @@
    "source": "MarketBeat",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGVLN0dPblpLM3dGYm1vWnpGM0xaVk4yczFkNXFfQzNaSmg2eFRxcnNfbExjM0JqUURHZkdxTHZzNEZPNTdSSnZMOGlTSlZUOXRFVE1Oend5Vk9XbFVuWXdWREwyZnVjU2w1a0lzZktFNXIyczZrTUI4XzM2bmFod1lKZWctR0RfZ1gwYVlyTEE5R0pkNnRjdTJFbTRfUWJzUi0xVzJ1MlduSGNjQkJUM3V4NEdLbVRwbkVBVA?oc=5",
    "summary": "Forgent rose about 11% on Dec 1, its strongest day since the post-earnings selloff, as AI-infrastructure and data-center power names rebounded together. The bounce follows insider cluster buying and the stock's late-November post-IPO low."
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "Why Forgent Power Solutions (FPS) Failed to Live Up to Its IPO Hype",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGd3X28zMHpFdHNvSWpFaW9DS3NWVDdWQk96Y1gwUXotYmJxRTVlUjNsUGhYVEsxczBQbmlEUHNYZ3EtbkhZRkNBRTVuVFhRX21iRWVRU19NSE5LbTlhcENEZWlRSGszQ3QwR2hiYVZwSGVvaUVYQndPRnEzR3BISE45dm1teTBuWE1yVldKRnFUUGlXd1hGaF93YmM?oc=5",
-   "summary": "A commentary piece looks at why the stock has fallen back toward its $27 February IPO price, after a July follow-on priced at $49, despite record results. It comes a day after FPS hit a new 1-year low, with no new company-specific news behind the slide."
   }
  ],
  "catalysts": [
+  {
+   "when": "2027-01-28",
+   "label": "First annual shareholder meeting",
+   "detail": "Forgent's first annual meeting as a public company, set in its Dec 10 proxy filing; routine votes (directors, auditor) expected.",
+   "confirmed": true
+  },
   {
    "when": "~2027-02",
    "label": "Fiscal Q2 2027 results",
@@ -71,5 +77,5 @@
    "confirmed": false
   }
  ],
- "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and adjusted EBITDA of $105M, and raised its FY2027 guide to $2.45-2.65B revenue, with backlog already covering the full-year guide and hyperscaler orders building through 2028. The stock nonetheless slid because the guide midpoint trailed estimates and brokers cut targets (Wells Fargo $25, Baird $27, Bernstein $33, JPMorgan $32 after a further cut on Dec 7, Morgan Stanley $40, KeyBanc $46), hitting a post-IPO low of $16.88 on Nov 25 before rebounding more than 35% in a week to a $24.01 close on Dec 3 alongside the AI-infrastructure rally; it gave back about 9% to roughly $21.90 on Dec 4 as the sector sold off on OpenAI revenue worries and fell another ~7% to $20.33 on Dec 7, before steadying with a $20.71 close (+1.9%) on Dec 8 (MarketBeat consensus target still about $44.30, Moderate Buy). Insiders answered the selloff with cluster buying (CEO, CFO, general counsel, CAO and several directors), and the next hard checkpoint is fiscal Q2 results around February."
+ "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and adjusted EBITDA of $105M, and raised its FY2027 guide to $2.45-2.65B revenue, with backlog already covering the full-year guide and hyperscaler orders building through 2028. The stock nonetheless slid because the guide midpoint trailed estimates and brokers cut targets (Wells Fargo $25, Baird $27, Bernstein $33, JPMorgan $32 after a further cut on Dec 7, Morgan Stanley $40, KeyBanc $46), hitting a post-IPO low of $16.88 on Nov 25 before rebounding more than 35% in a week to a $24.01 close on Dec 3 alongside the AI-infrastructure rally; it gave back about 9% to roughly $21.90 on Dec 4 as the sector sold off on OpenAI revenue worries and fell another ~7% to $20.33 on Dec 7, before steadying with a $20.71 close (+1.9%) on Dec 8 (MarketBeat consensus target still about $44.30, Moderate Buy). Insiders answered the selloff with cluster buying (CEO, CFO, general counsel, CAO and several directors), and after the first annual meeting on Jan 28, 2027 the next hard checkpoint is fiscal Q2 results around February."
 }

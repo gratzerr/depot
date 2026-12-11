@@ -2,6 +2,13 @@
  "ticker": "NBIS",
  "news": [
   {
+   "date": "2026-12-11",
+   "headline": "Nebius could face delays at Pennsylvania data center, PJM filings suggest",
+   "source": "Blockspace Media",
+   "url": "https://news.google.com/rss/search?q=Nebius+Pennsylvania+PJM+filings+delays",
+   "summary": "Blockspace reports that grid-operator (PJM) interconnection filings point to possible timing slippage at Nebius's planned Highridge campus in Pennsylvania, where management targeted 250-350MW live by end-2027 out of up to 1.2GW. Nebius has not commented; it would add to the colocation power delays that already pushed its $7B ARR milestone into February."
+  },
+  {
    "date": "2026-12-10",
    "headline": "Nebius drops 7-10% as Nscale pauses West Virginia data center and Musk warns AI funding is drying up",
    "source": "Barron's / Benzinga / Invezz",
@@ -42,20 +49,13 @@
    "source": "Blockspace Media",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWNucHVJZ295R1BLZmxia0hHZmRlbzl3bThkdTNybjBlcktBZ1NQNG5TTHBrTGpJeVJTeXRZbXYzaXhYY19OMWVjSk9Qd1E2SU9tdXhEMU1iNDRpU3ZGMEZ1bHdkU1hwM1RCX09ONEhXZjBVbjRVSnFwTlMtaElmR2p4RDdiMWdkc1FiVzJzZi1OUlRiREFuVDl2alliWTQ?oc=5",
    "summary": "Nebius laid out how it intends to pay for the 2027 build-out: $17-20B of customer prepayments (up from about $10B committed in 2026) plus a planned $10-15B of asset-backed financing on investment-grade contracts, together covering 75-85% of the $40-45B capex. Management expects to reach pre-tax breakeven in Q4 2027, after financing costs; the remaining gap would come from its ~$7.4B cash and new capital."
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "Nebius adds ex-Vantage duo to data center leadership team",
-   "source": "Data Center Dynamics",
-   "url": "https://news.google.com/rss/search?q=Nebius+adds+ex-Vantage+duo+to+data+center+leadership+team",
-   "summary": "Nebius named two former Vantage Data Centers executives as vice presidents for data center infrastructure. The hires strengthen in-house build and delivery capability just as colocation-partner power delays have pushed back its capacity and ARR milestones."
   }
  ],
  "catalysts": [
   {
    "when": "2026-12-11",
    "label": "Nasdaq-100 annual reconstitution decision",
-   "detail": "Membership is ranked on market cap at the Nov 30 close; members outside the 125 largest eligible Nasdaq companies are removed. After the 7-9% rebound on Nov 30, reports (IBD) indicate Nebius made the cut while CoreWeave may be dropped. Nasdaq usually announces the result on the second Friday of December (about Dec 11), effective before the open on Monday Dec 21. Not yet confirmed by Nasdaq.",
+   "detail": "Nasdaq announces the annual Nasdaq-100 reconstitution after the close on Friday Dec 11, effective before the open on Monday Dec 21. Membership is ranked on market cap at the Nov 30 close; reports (IBD) indicated Nebius made the cut while CoreWeave may be dropped, and Anthropic is expected to join. Not yet confirmed by Nasdaq at time of writing.",
    "confirmed": false
   },
   {
@@ -101,5 +101,5 @@
    "confirmed": true
   }
  ],
- "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B, and the stock has whipsawed with the neocloud group since its $75.60 low on Nov 25. After a Canaccord Buy initiation ($190 target) lifted it to about $100 on Dec 9, it fell roughly 7-10% to around $90 on Dec 10 as neocloud funding fears returned (Nvidia warning on capital-raising delays, Nscale pausing an Anthropic-linked build, Musk saying AI data-center money is running out) and BNP Paribas halved its target to $198. Management's answer is customer-funded growth ($17-20B of expected 2027 prepayments plus asset-backed debt covering 75-85% of $40-45B capex behind a $12-13B 2027 revenue target) and broader distribution via Cloudflare, CDW and TD Synnex; next up is Nasdaq's annual Nasdaq-100 reconstitution announcement around Dec 11, then Q4 results expected around Feb 11, 2027."
+ "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. After a Canaccord Buy initiation ($190 target) lifted it to about $100 on Dec 9, it fell roughly 7-10% to around $90 on Dec 10, down about a third in a month, as neocloud funding fears returned (Nvidia risk disclosures on capital-raising delays, Nscale pausing an Anthropic-linked build, Musk saying AI data-center money is running out) and BNP Paribas halved its target to $198; on Dec 11 PJM filings hinted at possible delays at the planned Pennsylvania campus as well. Management's answer is customer-funded growth ($17-20B of expected 2027 prepayments plus asset-backed debt covering 75-85% of $40-45B capex behind a $12-13B 2027 revenue target) and broader distribution via Cloudflare, CDW and TD Synnex; the immediate swing factor is Nasdaq's Nasdaq-100 reconstitution announcement after the close on Dec 11, then Q4 results expected around Feb 11, 2027."
 }

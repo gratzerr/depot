@@ -2,6 +2,13 @@
  "ticker": "OSS",
  "news": [
   {
+   "date": "2026-12-11",
+   "headline": "OSS CEO Michael Knowles has shares withheld to cover RSU taxes",
+   "source": "Form 4 / Kalkine Media",
+   "url": "https://news.google.com/rss/search?q=One+Stop+Systems+Knowles+Form+4",
+   "summary": "A Form 4 shows CEO Michael Knowles forfeited 19,675 shares on Dec 5 to cover tax withholding on vesting restricted stock units. This is an automatic tax-related transaction, not an open-market sale, so it says little about insider sentiment."
+  },
+  {
    "date": "2026-12-09",
    "headline": "One Stop Systems Announces Collaboration with Panmnesia to Develop Advanced AI Data Center Solutions",
    "source": "GlobeNewswire / The Register / Businesskorea",
@@ -42,20 +49,13 @@
    "source": "GlobeNewswire / TradingView",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdTY0ZFp0MUNLc0dBM1BZZWZkMVcxZ1VuZWpLdDZPVGIyOE94RURYYk5PbmpWNGV3bk1RYVEzR045R3pFdVhfRFJoOHJ3X2sxOWRnN0xub192dWVsRGpBd1pBczVwMjkyVXE2VE5EQVJYaVFYQWVDU0l5cjhzbTA0bC1vZlhZb3JiZEczc0tHV2kzWGcxbm9KaF9sUHNDUDVhSEUwQW5wSFVnTjVYTnZuazJ5dmpxX19yRXNRUHl3Y0NfTGxlMGhOV3lBZG1fSzlUOWhkWUZTWkVBTldQb1lfbEsyWGVabTFFdW9TbUR3VTA4dTN4N1gtYmI3RTQxZW0zYVFhN1R1UUpzWG5kTDNqWGUyRjIwM28?oc=5",
    "summary": "The U.S. Army awarded OSS a $2.75M contract to develop a next-generation compute appliance for tactical ground vehicles. It extends OSS's existing rugged-edge work for Army vehicle programs and adds to its defense pipeline."
-  },
-  {
-   "date": "2026-10-28",
-   "headline": "One Stop Systems Reports Q3 2026 Results",
-   "source": "GlobeNewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/10/28/3390120/0/en/one-stop-systems-reports-q3-2026-results.html",
-   "summary": "Continuing-operations revenue rose about 36% to $12.6M, with year-to-date book-to-bill of 1.46. Full-year growth guidance was raised to about 40%, but a bad-debt charge and a legal settlement deepened the quarterly loss."
   }
  ],
  "catalysts": [
   {
    "when": "2026-12-11",
    "label": "Russell 3000/2000 deletion takes effect",
-   "detail": "Preliminary list (Nov 13) shows OSS exiting the Russell 3000 in the December 2026 reconstitution; changes are effective after the close on Dec 11, with reconstituted indexes trading from Dec 14. Expect index-fund selling pressure into that close; lists are final once FTSE Russell locks them in early December.",
+   "detail": "OSS leaves the Russell 3000/2000 in FTSE Russell's December 2026 reconstitution; the change takes effect after today's close (Dec 11), with reconstituted indexes trading from Dec 14. Index-fund selling typically peaks into the closing auction, after which that technical pressure should fade.",
    "confirmed": true
   },
   {
@@ -65,5 +65,5 @@
    "confirmed": false
   }
  ],
- "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a string of business wins: a $2.75M U.S. Army contract for a next-generation tactical-vehicle compute appliance (Nov 9), a $1M follow-on order taking a defense-intelligence program to nearly $6M (Nov 12), and on Dec 9 a collaboration with Panmnesia to co-develop a PCIe 6.4/CXL 3.2 switch tray for rack-scale AI data centers, pushing OSS beyond the edge into data-center AI. The stock tells a different story: margin strain, cash burn and the new $50M ATM left it about 35% lower over 30 days, closing at roughly $5.04 on Dec 9 after a 52-week low of $3.80 on Nov 25; analysts keep Buy ratings (consensus ~$13). The near-term headwind is OSS's deletion from the Russell 3000/2000, effective after the close on Dec 11, which usually brings forced index-fund selling; Q4 results around March 2027 are the next fundamental test."
+ "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a string of business wins: a $2.75M U.S. Army contract for a next-generation tactical-vehicle compute appliance (Nov 9), a $1M follow-on order taking a defense-intelligence program to nearly $6M (Nov 12), and on Dec 9 a collaboration with Panmnesia to co-develop a PCIe 6.4/CXL 3.2 switch tray for rack-scale AI data centers, pushing OSS beyond the edge into data-center AI. The stock tells a different story: margin strain, cash burn and the new $50M ATM left it about 35% lower over 30 days, closing at roughly $5.04 on Dec 9 after a 52-week low of $3.80 on Nov 25; analysts keep Buy ratings (consensus ~$13). The near-term headwind is OSS's deletion from the Russell 3000/2000, effective after today's close (Dec 11), which usually brings forced index-fund selling into the closing auction before that pressure fades; Q4 results around March 2027 are the next fundamental test."
 }

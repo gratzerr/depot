@@ -11,8 +11,8 @@
   {
    "date": "2026-12-10",
    "headline": "Forgent Power Solutions sets 2027 annual meeting for Jan. 28 and files annual report to shareholders",
-   "source": "SEC / StreetInsider / Kalkine",
-   "url": "https://news.google.com/rss/search?q=Forgent+Power+Solutions+annual+meeting+Jan+28",
+   "source": "SEC (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000052/fps-20261210.htm",
    "summary": "Forgent filed its proxy materials and annual report to shareholders (Form ARS for the fiscal year ended June 30) and scheduled its first annual meeting as a public company for January 28, 2027. It is a routine governance step with no change to guidance."
   },
   {
@@ -30,18 +30,18 @@
    "summary": "JPMorgan cut its price target on Forgent to $32 from $35 while keeping an Overweight rating; the shares opened at $20.70 vs a $21.90 prior close and finished the day at $20.33, down about 7.2%, amid a broader AI-infrastructure selloff."
   },
   {
-   "date": "2026-12-04",
-   "headline": "Why Is Forgent Power Solutions (FPS) Stock Down -7.21% Today?",
-   "source": "Tickeron",
-   "url": "https://tickeron.com/blogs/why-is-forgent-power-solutions-fps-stock-down-7-21-today-53660/",
-   "summary": "Forgent closed Dec 4 at about $21.90, down roughly 8.8% from $24.01, as AI-infrastructure names sold off on a report that OpenAI missed its Q4 revenue target. No company-specific news was behind the move, which followed gains of about 12% on Dec 1 and about 5% on Dec 3."
+   "date": "2026-11-20",
+   "headline": "Forgent insiders buy shares after the post-earnings selloff",
+   "source": "Form 4 filings / The Cerbat Gem",
+   "url": "https://www.thecerbatgem.com/2026/11/17/forgent-power-solutions-nysefps-shares-gap-up-after-insider-buying-activity.html",
+   "summary": "Several insiders bought stock on the open market after the November slide, including Tyson Hottinger (11,800 shares at $20.76 on Nov 16) and director Gregory Spierkel (25,000 shares at $18.48 on Nov 20). Cluster buying near the lows is a sign of internal confidence, though the dollar amounts are modest."
   },
   {
-   "date": "2026-12-03",
-   "headline": "How Much Upside is Left in Forgent Power (FPS)? Wall Street Analysts Think 84.58%",
-   "source": "Nasdaq / Zacks",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGxBSVZRM1B0am5TYWRhREF1MXlkX05PZ2MzSVZiSFNZUHQ3ZEIycTNZQkVpWjFPSzVlaVFNRVpWU25UWFl1UlVES25EdDlXMW16Y1UwWi1GRkFteEJmQThndXo4azlia0lOREM4dE41RDE2WHVoN1FJSFFBdW5kc3pOUVRlQ25KOFBwUXRxa2hOZ3MwWlZQMnNGMHJYcWUwa2hKRg?oc=5",
-   "summary": "Zacks notes the mean analyst price target implies roughly 85% upside from the current price even after the post-earnings target cuts, and that estimate revisions have been moving higher. The sell side remains rated 'Moderate Buy', with most analysts at Buy."
+   "date": "2026-11-12",
+   "headline": "Forgent Power Solutions reports record fiscal Q1 2027 revenue and updates FY27 guidance",
+   "source": "GuruFocus / Benzinga",
+   "url": "https://www.gurufocus.com/news/9194263/forgent-power-solutions-fps-reports-strong-q1-results-updates-fy27-guidance",
+   "summary": "Fiscal Q1 revenue jumped 69% to a record $478.6M, ahead of the $462.4M consensus. Management now guides to roughly 80% revenue growth and near 90% adjusted EBITDA growth at the midpoint for fiscal 2027, with backlog extending into 2028."
   }
  ],
  "catalysts": [
@@ -70,5 +70,5 @@
    "confirmed": false
   }
  ],
- "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and adjusted EBITDA of $105M, and raised its FY2027 guide to $2.45-2.65B revenue, with backlog already covering the full-year guide and hyperscaler orders building through 2028. The stock nonetheless slid because the guide midpoint trailed estimates and brokers cut targets (Wells Fargo $25, Baird $27, Bernstein $33, JPMorgan $32 after a further cut on Dec 7, Morgan Stanley $40, KeyBanc $46), hitting a post-IPO low of $16.88 on Nov 25 before rebounding more than 35% in a week to a $24.01 close on Dec 3 alongside the AI-infrastructure rally; it gave back about 9% to roughly $21.90 on Dec 4 as the sector sold off on OpenAI revenue worries and fell another ~7% to $20.33 on Dec 7, then swung between $20.71 and $22.55 at the close and ended the week at $21.15 on Dec 11 (MarketBeat consensus target still about $44.30, Moderate Buy). Insiders answered the selloff with cluster buying (CEO, CFO, general counsel, CAO and several directors), and after the first annual meeting on Jan 28, 2027 the next hard checkpoint is fiscal Q2 results around February."
+ "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and adjusted EBITDA of $105M, and raised its FY2027 guide to $2.45-2.65B revenue, with backlog already covering the full-year guide and hyperscaler orders building through 2028. The stock nonetheless slid because the guide midpoint trailed estimates and brokers cut targets (Wells Fargo $25, Baird $27, Bernstein $33, JPMorgan $32 after a further cut on Dec 7, Morgan Stanley $40, KeyBanc $46), hitting a post-IPO low of $16.88 on Nov 25 before rebounding more than 35% in a week to a $24.01 close on Dec 3 alongside the AI-infrastructure rally; it gave back about 9% to roughly $21.90 on Dec 4 as the sector sold off on OpenAI revenue worries and fell another ~7% to $20.33 on Dec 7, then swung between $20.71 and $22.55 at the close and ended the week at $21.15 on Dec 11 (MarketBeat consensus target still about $44.30, Moderate Buy). Insiders answered the selloff with a cluster of open-market buys in mid-to-late November, and after the first annual meeting on Jan 28, 2027 the next hard checkpoint is fiscal Q2 results around February."
 }

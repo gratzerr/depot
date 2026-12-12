@@ -4,9 +4,9 @@
   {
    "date": "2026-12-11",
    "headline": "OSS CEO Michael Knowles has shares withheld to cover RSU taxes",
-   "source": "Form 4 / Kalkine Media",
-   "url": "https://news.google.com/rss/search?q=One+Stop+Systems+Knowles+Form+4",
-   "summary": "A Form 4 shows CEO Michael Knowles forfeited 19,675 shares on Dec 5 to cover tax withholding on vesting restricted stock units. This is an automatic tax-related transaction, not an open-market sale, so it says little about insider sentiment."
+   "source": "Form 4 / Kalkine",
+   "url": "https://kalkine.com/news/announcements/michael-knowles-forfeits-19675-shares-for-tax-on-rsu-vest",
+   "summary": "CEO Michael Knowles had 19,675 shares withheld on Dec 5 at $5.54 to cover taxes on 50,000 vesting stock units, leaving him with about 570,000 shares including unvested units. This is an automatic tax transaction, not an open-market sale, so it says little about insider sentiment."
   },
   {
    "date": "2026-12-09",
@@ -23,13 +23,6 @@
    "summary": "A Seeking Alpha contributor argues the recent slide is driven by index-fund selling ahead of OSS's Russell 3000/2000 deletion rather than by the business, which has raised growth guidance again this year. A second piece the same day was more cautious, calling the stock much cheaper but not yet cheap enough."
   },
   {
-   "date": "2026-11-25",
-   "headline": "One Stop Systems (OSS) Stock Slides -29% in 30 Days on ATM Financing Concerns",
-   "source": "Tickeron",
-   "url": "https://tickeron.com/blogs/one-stop-systems-oss-stock-slides-29-in-30-days-on-atm-financing-concerns-48252/",
-   "summary": "OSS shares fell about 29% in the 30 days after the company filed a $50M at-the-market equity program on Oct 28, touching a 52-week low of $3.80 on Nov 25. The slide reflects dilution and cash-burn worries despite the recent defense contract wins."
-  },
-  {
    "date": "2026-11-20",
    "headline": "One Stop Systems on FTSE Russell's preliminary Russell 3000 deletion list",
    "source": "FTSE Russell / TradingView",
@@ -42,6 +35,13 @@
    "source": "GlobeNewswire",
    "url": "https://www.globenewswire.com/news-release/2026/11/12/3401516/0/en/oss-receives-10th-order-since-may-2025-from-leading-defense-and-intelligence-contractor.html",
    "summary": "OSS won a $1M follow-on order, its tenth since May 2025, from an unnamed defense and intelligence contractor for Gen 5 PCIe 4U short-depth servers used in a next-generation GNSS simulation platform. That brings cumulative program orders to nearly $6M, and OSS sees further order opportunities in 2027 and 2028."
+  },
+  {
+   "date": "2026-11-09",
+   "headline": "OSS awarded $2.75 million contract by U.S. Army to develop next-generation compute appliance for tactical ground vehicles",
+   "source": "OSS press release / Investing News Network",
+   "url": "https://investingnews.com/oss-awarded-2-75-million-contract-by-u-s-army-to-develop-next-generation-compute-appliance-for-tactical-ground-vehicles/",
+   "summary": "The Army is paying OSS to develop a rugged, SOSA-aligned compute system for ground vehicles, with working systems expected in the second half of 2027. The open-standard design could carry over to other U.S. and allied vehicle platforms, which is where follow-on production revenue would come from."
   }
  ],
  "catalysts": [
@@ -55,6 +55,12 @@
    "when": "2027-Q1",
    "label": "Q4/FY2026 results",
    "detail": "Expected around March 2027; date not announced. Watch whether ~40% FY growth guidance is met and whether the ATM is used.",
+   "confirmed": false
+  },
+  {
+   "when": "2027-H2",
+   "label": "Army vehicle compute appliance delivery",
+   "detail": "OSS expects to deliver working systems under its $2.75M U.S. Army contract in the second half of 2027; follow-on production orders are possible but not guaranteed.",
    "confirmed": false
   }
  ],

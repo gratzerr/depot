@@ -42,20 +42,13 @@
    "source": "GlobeNewswire",
    "url": "https://www.globenewswire.com/news-release/2026/11/12/3401516/0/en/oss-receives-10th-order-since-may-2025-from-leading-defense-and-intelligence-contractor.html",
    "summary": "OSS won a $1M follow-on order, its tenth since May 2025, from an unnamed defense and intelligence contractor for Gen 5 PCIe 4U short-depth servers used in a next-generation GNSS simulation platform. That brings cumulative program orders to nearly $6M, and OSS sees further order opportunities in 2027 and 2028."
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "OSS Awarded $2.75 Million Contract by U.S. Army to Develop Next-Generation Compute Appliance for Tactical Ground Vehicles",
-   "source": "GlobeNewswire / TradingView",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdTY0ZFp0MUNLc0dBM1BZZWZkMVcxZ1VuZWpLdDZPVGIyOE94RURYYk5PbmpWNGV3bk1RYVEzR045R3pFdVhfRFJoOHJ3X2sxOWRnN0xub192dWVsRGpBd1pBczVwMjkyVXE2VE5EQVJYaVFYQWVDU0l5cjhzbTA0bC1vZlhZb3JiZEczc0tHV2kzWGcxbm9KaF9sUHNDUDVhSEUwQW5wSFVnTjVYTnZuazJ5dmpxX19yRXNRUHl3Y0NfTGxlMGhOV3lBZG1fSzlUOWhkWUZTWkVBTldQb1lfbEsyWGVabTFFdW9TbUR3VTA4dTN4N1gtYmI3RTQxZW0zYVFhN1R1UUpzWG5kTDNqWGUyRjIwM28?oc=5",
-   "summary": "The U.S. Army awarded OSS a $2.75M contract to develop a next-generation compute appliance for tactical ground vehicles. It extends OSS's existing rugged-edge work for Army vehicle programs and adds to its defense pipeline."
   }
  ],
  "catalysts": [
   {
-   "when": "2026-12-11",
-   "label": "Russell 3000/2000 deletion takes effect",
-   "detail": "OSS leaves the Russell 3000/2000 in FTSE Russell's December 2026 reconstitution; the change takes effect after today's close (Dec 11), with reconstituted indexes trading from Dec 14. Index-fund selling typically peaks into the closing auction, after which that technical pressure should fade.",
+   "when": "2026-12-14",
+   "label": "First session outside the Russell 3000/2000",
+   "detail": "OSS's Russell 3000/2000 deletion took effect after the Dec 11 close, and the reconstituted indexes trade from Dec 14. Forced selling by index funds should now be over, which removes the technical overhang from the stock.",
    "confirmed": true
   },
   {
@@ -65,5 +58,5 @@
    "confirmed": false
   }
  ],
- "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a string of business wins: a $2.75M U.S. Army contract for a next-generation tactical-vehicle compute appliance (Nov 9), a $1M follow-on order taking a defense-intelligence program to nearly $6M (Nov 12), and on Dec 9 a collaboration with Panmnesia to co-develop a PCIe 6.4/CXL 3.2 switch tray for rack-scale AI data centers, pushing OSS beyond the edge into data-center AI. The stock tells a different story: margin strain, cash burn and the new $50M ATM left it about 35% lower over 30 days, closing at roughly $5.04 on Dec 9 after a 52-week low of $3.80 on Nov 25; analysts keep Buy ratings (consensus ~$13). The near-term headwind is OSS's deletion from the Russell 3000/2000, effective after today's close (Dec 11), which usually brings forced index-fund selling into the closing auction before that pressure fades; Q4 results around March 2027 are the next fundamental test."
+ "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a string of business wins: a $2.75M U.S. Army contract for a next-generation tactical-vehicle compute appliance (Nov 9), a $1M follow-on order taking a defense-intelligence program to nearly $6M (Nov 12), and on Dec 9 a collaboration with Panmnesia to co-develop a PCIe 6.4/CXL 3.2 switch tray for rack-scale AI data centers, pushing OSS beyond the edge into data-center AI. The stock tells a different story: margin strain, cash burn and the new $50M ATM left it about 35% lower over 30 days, closing at roughly $5.04 on Dec 9 after a 52-week low of $3.80 on Nov 25; analysts keep Buy ratings (consensus ~$13). The Russell 3000/2000 deletion took effect after the Dec 11 close, so the forced index-fund selling that weighed on the stock should now be over; Q4 results around March 2027 are the next fundamental test."
 }

@@ -2,6 +2,13 @@
  "ticker": "FPS",
  "news": [
   {
+   "date": "2026-12-11",
+   "headline": "FPS Plunges 26.6% in 3 Months: Time to Buy, Sell or Hold the Stock?",
+   "source": "Zacks / TradingView",
+   "url": "https://www.tradingview.com/news/zacks:5cb6ad0fa094b:0-fps-plunges-26-6-in-3-months-time-to-buy-sell-or-hold-the-stock/",
+   "summary": "Zacks keeps Forgent at Rank #2 (Buy) despite a 26.6% three-month slide, pointing to 89% revenue growth to $1.42B in fiscal 2026 and a roughly $3B backlog at June 30, up 256%. The shares closed at $21.15 on Dec 11, little changed on the day."
+  },
+  {
    "date": "2026-12-10",
    "headline": "Forgent Power Solutions sets 2027 annual meeting for Jan. 28 and files annual report to shareholders",
    "source": "SEC / StreetInsider / Kalkine",
@@ -14,13 +21,6 @@
    "source": "Seeking Alpha",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFFmMWxIRXFkejlWd3JqeVlnRncwd2llUTFYWWV5WjJxS2JxYlNYajhuNGhwU29OMWlvcXpGeUFvS05XTjdkbXUzMEZHYjcwSFFDZndWb2stTDNfbmZzek5vYzdzRkdGZkFJY1hCLXhpVzEwWFBlMzZrckJVVGNNSFlPZGJmakJqVjJWbkpZMHlDaHppelpuenlfMnZ2RXo3VFNaYVVMWjdteEJa?oc=5",
    "summary": "A Seeking Alpha contributor acknowledges real risks after the post-IPO slide but argues the stock is priced below what Forgent's record growth and backlog justify. It is an opinion piece rather than company news, adding to the debate over whether the selloff has gone too far."
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Why Is Forgent Power Solutions (FPS) Stock Down -1.23% Today?",
-   "source": "Tickeron",
-   "url": "https://tickeron.com/blogs/why-is-forgent-power-solutions-fps-stock-down-1-23-today-57898",
-   "summary": "Forgent traded between $19.50 and $20.75 on Dec 8 and was slightly lower for much of the session, but finished at $20.71, up about 1.9% from Monday's $20.33 close. There was no new company announcement; the stock continues to move with AI power-equipment peers following JPMorgan's target cut."
   },
   {
    "date": "2026-12-07",
@@ -70,5 +70,5 @@
    "confirmed": false
   }
  ],
- "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and adjusted EBITDA of $105M, and raised its FY2027 guide to $2.45-2.65B revenue, with backlog already covering the full-year guide and hyperscaler orders building through 2028. The stock nonetheless slid because the guide midpoint trailed estimates and brokers cut targets (Wells Fargo $25, Baird $27, Bernstein $33, JPMorgan $32 after a further cut on Dec 7, Morgan Stanley $40, KeyBanc $46), hitting a post-IPO low of $16.88 on Nov 25 before rebounding more than 35% in a week to a $24.01 close on Dec 3 alongside the AI-infrastructure rally; it gave back about 9% to roughly $21.90 on Dec 4 as the sector sold off on OpenAI revenue worries and fell another ~7% to $20.33 on Dec 7, then drifted in a $20.70-22.50 range through Dec 10 (MarketBeat consensus target still about $44.30, Moderate Buy). Insiders answered the selloff with cluster buying (CEO, CFO, general counsel, CAO and several directors), and after the first annual meeting on Jan 28, 2027 the next hard checkpoint is fiscal Q2 results around February."
+ "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and adjusted EBITDA of $105M, and raised its FY2027 guide to $2.45-2.65B revenue, with backlog already covering the full-year guide and hyperscaler orders building through 2028. The stock nonetheless slid because the guide midpoint trailed estimates and brokers cut targets (Wells Fargo $25, Baird $27, Bernstein $33, JPMorgan $32 after a further cut on Dec 7, Morgan Stanley $40, KeyBanc $46), hitting a post-IPO low of $16.88 on Nov 25 before rebounding more than 35% in a week to a $24.01 close on Dec 3 alongside the AI-infrastructure rally; it gave back about 9% to roughly $21.90 on Dec 4 as the sector sold off on OpenAI revenue worries and fell another ~7% to $20.33 on Dec 7, then swung between $20.71 and $22.55 at the close and ended the week at $21.15 on Dec 11 (MarketBeat consensus target still about $44.30, Moderate Buy). Insiders answered the selloff with cluster buying (CEO, CFO, general counsel, CAO and several directors), and after the first annual meeting on Jan 28, 2027 the next hard checkpoint is fiscal Q2 results around February."
 }

@@ -10,13 +10,6 @@
   },
   {
    "date": "2026-12-11",
-   "headline": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index",
-   "source": "Nasdaq / GlobeNewswire",
-   "url": "https://www.stocktitan.net/news/NDAQ/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-tcw8m6ru504j.html",
-   "summary": "Nasdaq will add Anthropic, General Motors, Hilton, Kimberly-Clark and Medline and remove Alnylam, CoreWeave, DexCom, Microchip and Old Dominion before the open on Dec 21. Nebius, added in June, is not on the removal list and keeps its seat despite having slipped close to the cutoff."
-  },
-  {
-   "date": "2026-12-11",
    "headline": "Nebius sinks 6.6% as Wells Fargo warns neocloud credit risk is turning into project delays",
    "source": "TIKR / Benzinga / Crypto Briefing",
    "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-6-wells-fargo-180512401.html",
@@ -35,6 +28,13 @@
    "source": "Barron's / Benzinga / Invezz",
    "url": "https://invezz.com/ie/news/2026/12/10/why-are-coreweave-nebius-and-iren-stocks-down-pre-market-on-thursday/",
    "summary": "Nebius closed down 9.9% at $90.23 on December 10, now down about a third in a month, after Nvidia flagged capital-raising delays at neocloud providers, UK peer Nscale paused an Anthropic-linked West Virginia build and Elon Musk warned that AI data-center funding is running out. Nebius IR stressed there are no Nvidia guarantees, backstops or revenue shares behind its contracts; BNP Paribas also cut its target to $198 from $399."
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Canaccord starts Nebius at Buy with a $190 target, calling the selloff overdone",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/canaccords-190-target-says-nebiuss-selloff-went-too-far",
+   "summary": "Canaccord Genuity's Kingsley Crane initiated coverage with a Buy rating and a target about 105% above the prior close of $92.54, framing 2027 as a delivery year in which bringing capacity online is the main constraint. The shares rose about 8% that day but gave it all back over the next two sessions as neocloud funding worries returned."
   },
   {
    "date": "2026-12-08",
@@ -107,5 +107,5 @@
    "confirmed": true
   }
  ],
- "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but data-center delays pushed the $7B ARR milestone to February and 2026 revenue to the low end of guidance. The stock has fallen from $114.85 on Dec 3 to $84.29 on Dec 11 as neocloud funding fears returned, and Nvidia's plan to rent rather than sell systems to regional clouds adds a new open question: it is unclear whether Nebius is covered. Nebius keeps its Nasdaq-100 seat, and expects $17-20B of 2027 customer prepayments plus more than $10B of asset-backed financing to carry most of its $40-45B capex plan; Q4 results around Feb 11, 2027 are the next fundamental test."
+ "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but data-center delays pushed the $7B ARR milestone to February and 2026 revenue to the low end of guidance. The stock has fallen from $114.85 on Dec 3 to $84.29 on Dec 11 as neocloud funding fears returned, and Nvidia's plan to rent rather than sell systems to regional clouds adds a new open question: it is unclear whether Nebius is covered. Analysts are split, with Canaccord starting at Buy with a $190 target a day before BNP Paribas halved its own to $198. Nebius keeps its Nasdaq-100 seat, and expects $17-20B of 2027 customer prepayments plus more than $10B of asset-backed financing to carry most of its $40-45B capex plan; Q4 results around Feb 11, 2027 are the next fundamental test."
 }

@@ -27,14 +27,14 @@
    "headline": "Forgent Power Solutions (NYSE:FPS) Shares Gap Down Following Analyst Downgrade",
    "source": "MarketBeat",
    "url": "https://www.marketbeat.com/instant-alerts/price-forgent-power-solutions-nyse-fps-shares-gap-down-following-analyst-downgrade-2026-12-07/",
-   "summary": "JPMorgan cut its price target on Forgent to $32 from $35 while keeping an Overweight rating; the shares opened at $20.70 vs a $21.90 prior close and finished the day at $20.33, down about 7.2%, amid a broader AI-infrastructure selloff."
+   "summary": "JPMorgan cut its price target to $32 from $35 while keeping an Overweight rating, citing limited room for fiscal 2027 revenue to beat guidance and softer second-half margin expectations. The shares closed down about 7.2% at $20.33 amid a broader AI-infrastructure selloff."
   },
   {
    "date": "2026-11-20",
    "headline": "Forgent insiders buy shares after the post-earnings selloff",
    "source": "Form 4 filings / The Cerbat Gem",
    "url": "https://www.thecerbatgem.com/2026/11/17/forgent-power-solutions-nysefps-shares-gap-up-after-insider-buying-activity.html",
-   "summary": "Several insiders bought stock on the open market after the November slide, including Tyson Hottinger (11,800 shares at $20.76 on Nov 16) and director Gregory Spierkel (25,000 shares at $18.48 on Nov 20). Cluster buying near the lows is a sign of internal confidence, though the dollar amounts are modest."
+   "summary": "Several insiders bought stock on the open market after the November slide, including the CFO (14,617 shares for about $300K at $20.52), legal chief Tyson Hottinger (11,800 shares at $20.76) and director Gregory Spierkel (25,000 shares at $18.48 on Nov 20). Cluster buying near the lows is a sign of internal confidence, though the dollar amounts are modest."
   },
   {
    "date": "2026-11-12",
@@ -70,5 +70,5 @@
    "confirmed": false
   }
  ],
- "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and adjusted EBITDA of $105M, and raised its FY2027 guide to $2.45-2.65B revenue, with backlog already covering the full-year guide and hyperscaler orders building through 2028. The stock nonetheless slid because the guide midpoint trailed estimates and brokers cut targets (Wells Fargo $25, Baird $27, Bernstein $33, JPMorgan $32 after a further cut on Dec 7, Morgan Stanley $40, KeyBanc $46), hitting a post-IPO low of $16.88 on Nov 25 before rebounding more than 35% in a week to a $24.01 close on Dec 3 alongside the AI-infrastructure rally; it gave back about 9% to roughly $21.90 on Dec 4 as the sector sold off on OpenAI revenue worries and fell another ~7% to $20.33 on Dec 7, then swung between $20.71 and $22.55 at the close and ended the week at $21.15 on Dec 11 (MarketBeat consensus target still about $44.30, Moderate Buy). Insiders answered the selloff with a cluster of open-market buys in mid-to-late November, and after the first annual meeting on Jan 28, 2027 the next hard checkpoint is fiscal Q2 results around February."
+ "pulse": "Forgent beat on Nov 12 with record fiscal Q1 revenue of $479M (+69%) and raised its FY2027 guide to $2.45-2.65B, with backlog extending into 2028. The stock still slid to a post-IPO low of $16.88 on Nov 25 as brokers cut targets, rebounded to $24.01 on Dec 3, and ended last week at $21.15 after JPMorgan questioned the room for further beats and second-half margins. Insiders bought the November dip; after the first annual meeting on Jan 28, 2027, fiscal Q2 results around February are the next hard checkpoint."
 }

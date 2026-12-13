@@ -2,6 +2,13 @@
  "ticker": "NBIS",
  "news": [
   {
+   "date": "2026-12-12",
+   "headline": "Nvidia to keep ownership of AI systems supplied to regional clouds, raising questions for Nebius",
+   "source": "TIKR / Chip Dispatch",
+   "url": "https://www.tikr.com/blog/nvidia-will-rent-its-own-chips-please-explain-that-neocloud-moat-to-me-again-says-jim-chanos-bad-news-for-coreweave-and-nebius",
+   "summary": "In remarks prepared for a Dec 10 House Intelligence Committee hearing, Nvidia CEO Jensen Huang said the company will retain ownership of systems supplied to regional cloud providers, starting with Vera Rubin. The Information reports the policy targets clouds operating outside the U.S.; whether Nebius, headquartered in Amsterdam with U.S. and European sites, is covered has not been clarified."
+  },
+  {
    "date": "2026-12-11",
    "headline": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index",
    "source": "Nasdaq / GlobeNewswire",
@@ -13,7 +20,7 @@
    "headline": "Nebius sinks 6.6% as Wells Fargo warns neocloud credit risk is turning into project delays",
    "source": "TIKR / Benzinga / Crypto Briefing",
    "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-6-wells-fargo-180512401.html",
-   "summary": "Nebius closed down 6.6% at $84.29 on Friday after Wells Fargo argued that tighter credit for neoclouds is starting to show up as data-center project delays, and a report said Nvidia is weighing a rental model for regional clouds. Nebius has the strongest balance sheet of the group (about $7.4B cash at Sept 30 plus a $3.5B Citi facility), but the stock is trading with the whole sector's financing worries."
+   "summary": "Nebius closed down 6.6% at $84.29 on Friday after Wells Fargo argued that tighter credit for neoclouds is starting to show up as data-center project delays, and investors digested Nvidia's plan to rent rather than sell systems to regional clouds. Nebius has the strongest balance sheet of the group (about $7.4B cash at Sept 30 plus a $3.5B Citi facility), but the stock is trading with the whole sector's financing worries."
   },
   {
    "date": "2026-12-11",
@@ -28,13 +35,6 @@
    "source": "Barron's / Benzinga / Invezz",
    "url": "https://invezz.com/ie/news/2026/12/10/why-are-coreweave-nebius-and-iren-stocks-down-pre-market-on-thursday/",
    "summary": "Nebius closed down 9.9% at $90.23 on December 10, now down about a third in a month, after Nvidia flagged capital-raising delays at neocloud providers, UK peer Nscale paused an Anthropic-linked West Virginia build and Elon Musk warned that AI data-center funding is running out. Nebius IR stressed there are no Nvidia guarantees, backstops or revenue shares behind its contracts; BNP Paribas also cut its target to $198 from $399."
-  },
-  {
-   "date": "2026-12-09",
-   "headline": "Canaccord Genuity initiates Nebius Group at Buy with $190 price target",
-   "source": "MarketScreener / StreetInsider",
-   "url": "https://www.tradingview.com/news/tradingview:66dd629965bcc:0-canaccord-genuity-initiates-coverage-of-nebius-group-at-buy-sets-price-target-at-190/",
-   "summary": "Canaccord's Kingsley Crane started coverage at Buy with a $190 target, roughly double the current price, arguing AI compute demand is real and still compounding despite the neocloud selloff. Nebius shares closed up 8.2% at $100.11 on Wednesday after the call."
   },
   {
    "date": "2026-12-08",
@@ -107,5 +107,5 @@
    "confirmed": true
   }
  ],
- "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but power delays at a colocation partner pushed the $7B ARR milestone to February and narrowed 2026 revenue guidance to $3.0-3.2B. The stock has slid to $84.29 (Dec 11 close) as neocloud funding fears returned: Nscale pausing an Anthropic-linked build, Nvidia's disclosure that neocloud partners face capital-raising delays, and on Dec 11 a 6.6% drop after Wells Fargo warned credit risk is turning into project delays and PJM grid filings suggested the Pennsylvania campus may not get full power until 2028 (inferred, not confirmed by Nebius). One overhang cleared after the Dec 11 close: Nasdaq's annual reconstitution dropped CoreWeave but kept Nebius in the Nasdaq-100. Management is counting on customer prepayments and asset-backed debt to fund $40-45B of capex behind a $12-13B 2027 revenue target, and Q4 results around Feb 11, 2027 are the next fundamental test."
+ "pulse": "Nebius delivered a big Q3 beat on Nov 12 (revenue $981M, +571%; adj. EBITDA $466M), but data-center delays pushed the $7B ARR milestone to February and 2026 revenue to the low end of guidance. The stock has fallen from $114.85 on Dec 3 to $84.29 on Dec 11 as neocloud funding fears returned, and Nvidia's plan to rent rather than sell systems to regional clouds adds a new open question: it is unclear whether Nebius is covered. Nebius keeps its Nasdaq-100 seat, and expects $17-20B of 2027 customer prepayments plus more than $10B of asset-backed financing to carry most of its $40-45B capex plan; Q4 results around Feb 11, 2027 are the next fundamental test."
 }

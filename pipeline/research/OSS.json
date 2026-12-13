@@ -27,7 +27,7 @@
    "headline": "One Stop Systems on FTSE Russell's preliminary Russell 3000 deletion list",
    "source": "FTSE Russell / TradingView",
    "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-deletions-20261113.pdf",
-   "summary": "OSS appears on the preliminary deletion list for FTSE Russell's first semi-annual December reconstitution, meaning it would leave the Russell 3000 and Russell 2000 only six months after joining in June. Changes take effect after the close on December 11, which typically brings forced index-fund selling around that date."
+   "summary": "OSS appeared on the preliminary deletion list for FTSE Russell's first semi-annual December reconstitution, only six months after joining the Russell 3000 and Russell 2000 in June. The changes were scheduled to take effect after the close on December 11, a date that typically brings forced index-fund selling."
   },
   {
    "date": "2026-11-12",
@@ -64,5 +64,5 @@
    "confirmed": false
   }
  ],
- "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a string of business wins: a $2.75M U.S. Army contract for a next-generation tactical-vehicle compute appliance (Nov 9), a $1M follow-on order taking a defense-intelligence program to nearly $6M (Nov 12), and on Dec 9 a collaboration with Panmnesia to co-develop a PCIe 6.4/CXL 3.2 switch tray for rack-scale AI data centers, pushing OSS beyond the edge into data-center AI. The stock tells a different story: margin strain, cash burn and the new $50M ATM drove it to a 52-week low of $3.80 on Nov 25, and it has only partly recovered, closing at $4.92 on Dec 11; analysts keep Buy ratings (consensus ~$13). The Russell 3000/2000 deletion took effect after the Dec 11 close, so the forced index-fund selling that weighed on the stock should now be over; Q4 results around March 2027 are the next fundamental test."
+ "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a $2.75M U.S. Army contract, a tenth order from a defense and intelligence contractor, and a Dec 9 collaboration with Panmnesia on a CXL switch tray for rack-scale AI data centers. The stock has lagged the news: margin strain, cash burn and the new $50M ATM drove it to a 52-week low of $3.80 on Nov 25, and it closed at $4.92 on Dec 11. Monday, Dec 14 is the first session after the scheduled Russell 3000/2000 deletion, which should ease index-fund selling; Q4 results around March 2027 are the next fundamental test."
 }

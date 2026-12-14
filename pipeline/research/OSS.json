@@ -2,18 +2,18 @@
  "ticker": "OSS",
  "news": [
   {
+   "date": "2026-12-14",
+   "headline": "One Stop Systems dropped from the Russell 3000 and Russell 2000",
+   "source": "MarketScreener / FTSE Russell",
+   "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-deletions-20261211.pdf",
+   "summary": "Index notices on December 14 confirm that OSS has left the Russell 3000 and Russell 2000, only six months after joining in June. The removal had been on FTSE Russell's deletion lists since Nov 13, so much of the index-fund selling may already have happened; it reflects index rules, not a change in the business."
+  },
+  {
    "date": "2026-12-11",
    "headline": "OSS CEO Michael Knowles has shares withheld to cover RSU taxes",
    "source": "Form 4 / Kalkine",
    "url": "https://kalkine.com/news/announcements/michael-knowles-forfeits-19675-shares-for-tax-on-rsu-vest",
    "summary": "CEO Michael Knowles had 19,675 shares withheld on Dec 5 at $5.54 to cover taxes on 50,000 vesting stock units, leaving him with about 570,000 shares including unvested units. This is an automatic tax transaction, not an open-market sale, so it says little about insider sentiment."
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "One Stop Systems still on FTSE Russell's Dec 11 Russell 3000 deletion list",
-   "source": "FTSE Russell",
-   "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-deletions-20261211.pdf",
-   "summary": "OSS stayed on every weekly update of the deletion list from Nov 13 through Dec 11, so it leaves the Russell 3000 only six months after joining in June. The change was scheduled to take effect after the Dec 11 close, which typically forces index funds to sell."
   },
   {
    "date": "2026-12-09",
@@ -48,7 +48,7 @@
   {
    "when": "2026-12-14",
    "label": "First session outside the Russell 3000/2000",
-   "detail": "OSS's Russell 3000/2000 deletion took effect after the Dec 11 close, and the reconstituted indexes trade from Dec 14. Forced selling by index funds should now be over, which removes the technical overhang from the stock.",
+   "detail": "Index notices on Dec 14 confirm OSS has left the Russell 3000 and 2000. Scheduled index-fund selling should now be largely done, which would remove a technical overhang from the stock.",
    "confirmed": true
   },
   {
@@ -64,5 +64,5 @@
    "confirmed": false
   }
  ],
- "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a $2.75M U.S. Army contract, a tenth order from a defense and intelligence contractor, and a Dec 9 collaboration with Panmnesia on a CXL switch tray for rack-scale AI data centers. The stock has lagged the news: margin strain, cash burn and the new $50M ATM drove it to a 52-week low of $3.80 on Nov 25, and it closed at $4.92 on Dec 11. Monday, Dec 14 is the first session after the scheduled Russell 3000/2000 deletion, which should ease index-fund selling; Q4 results around March 2027 are the next fundamental test."
+ "pulse": "OSS has followed its Q3 report (revenue +36% to $12.6M, FY2026 growth guidance raised to ~40%) with a $2.75M U.S. Army contract, a tenth order from a defense and intelligence contractor, and a Dec 9 collaboration with Panmnesia on a CXL switch tray for rack-scale AI data centers. The stock has lagged the news: margin strain, cash burn and the new $50M ATM drove it to a 52-week low of $3.80 on Nov 25, and it closed at $4.92 on Dec 11. Its removal from the Russell 3000/2000 is now confirmed, with Dec 14 the first session outside the indexes, which should ease index-fund selling; Q4 results around March 2027 are the next fundamental test."
 }

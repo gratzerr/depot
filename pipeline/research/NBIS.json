@@ -2,6 +2,13 @@
  "ticker": "NBIS",
  "news": [
   {
+   "date": "2026-12-14",
+   "headline": "Nebius is the only major neocloud left in the Nasdaq-100 after CoreWeave is removed",
+   "source": "Stocktwits / Yahoo Finance",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL",
+   "summary": "Nasdaq's annual reconstitution drops CoreWeave effective December 21, while Nebius, which had also been seen as at risk, keeps its place. That spares Nebius index-fund selling, but it does not ease the sector's funding worries: CoreWeave, Nebius and IREN each lost roughly 15-17% last week."
+  },
+  {
    "date": "2026-12-12",
    "headline": "Nvidia to keep ownership of AI systems supplied to regional clouds, raising questions for Nebius",
    "source": "TIKR / Chip Dispatch",
@@ -28,13 +35,6 @@
    "source": "Barron's / Benzinga / Invezz",
    "url": "https://invezz.com/ie/news/2026/12/10/why-are-coreweave-nebius-and-iren-stocks-down-pre-market-on-thursday/",
    "summary": "Nebius closed down 9.9% at $90.23 on December 10, now down about a third in a month, after Nvidia flagged capital-raising delays at neocloud providers, UK peer Nscale paused an Anthropic-linked West Virginia build and Elon Musk warned that AI data-center funding is running out. Nebius IR stressed there are no Nvidia guarantees, backstops or revenue shares behind its contracts; BNP Paribas also cut its target to $198 from $399."
-  },
-  {
-   "date": "2026-12-09",
-   "headline": "Canaccord starts Nebius at Buy with a $190 target, calling the selloff overdone",
-   "source": "TIKR",
-   "url": "https://www.tikr.com/blog/canaccords-190-target-says-nebiuss-selloff-went-too-far",
-   "summary": "Canaccord Genuity's Kingsley Crane initiated coverage with a Buy rating and a target about 105% above the prior close of $92.54, framing 2027 as a delivery year in which bringing capacity online is the main constraint. The shares rose about 8% that day but gave it all back over the next two sessions as neocloud funding worries returned."
   },
   {
    "date": "2026-12-08",

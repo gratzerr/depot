@@ -16,40 +16,6 @@
    "price": 0
   },
   {
-   "pid": "pp_NBIS",
-   "ticker": "NBIS",
-   "name": "Nebius Group Nv",
-   "assetType": "security",
-   "thesis": "",
-   "ySym": "NBIS",
-   "gquery": "Nebius Group Nv",
-   "links": {
-    "stocktwits": "https://stocktwits.com/symbol/NBIS",
-    "x": "https://x.com/search?q=%24NBIS&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=NBIS"
-   },
-   "shares": 0,
-   "price": 0,
-   "value": 0
-  },
-  {
-   "pid": "pp_FPS",
-   "ticker": "FPS",
-   "name": "Forgent Power Solutions-Cl A",
-   "assetType": "security",
-   "thesis": "",
-   "ySym": "FPS",
-   "gquery": "Forgent Power Solutions-Cl A",
-   "links": {
-    "stocktwits": "https://stocktwits.com/symbol/FPS",
-    "x": "https://x.com/search?q=%24FPS&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=FPS"
-   },
-   "shares": 0,
-   "price": 0,
-   "value": 0
-  },
-  {
    "pid": "pp_OSS",
    "ticker": "OSS",
    "name": "One Stop Systems Inc",

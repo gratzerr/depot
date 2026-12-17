@@ -63,6 +63,20 @@ jobs:
                                   print(f"FIN {tk} {row.replace(' ', '')} " + " ".join(f"{d.date()}={v:.0f}" for d, v in s.items()))
                       except Exception as e:
                           print(f"FIN {tk} ERROR {e}")
+                      try:   # Jahresumsaetze (YoY ueber ganze Geschaeftsjahre)
+                          a = t.income_stmt
+                          if "Total Revenue" in a.index:
+                              s = a.loc["Total Revenue"].dropna()
+                              print(f"ANN {tk} " + " ".join(f"{d.date()}={v:.0f}" for d, v in s.items()))
+                      except Exception as e:
+                          print(f"ANN {tk} ERROR {e}")
+                      try:   # Umsatzschaetzung laufendes (0y) und naechstes (+1y) Geschaeftsjahr
+                          re_ = t.revenue_estimate
+                          for per in re_.index:
+                              r = re_.loc[per]
+                              print(f"REVEST {tk} {per} avg={r.get('avg')} growth={r.get('growth')} yearAgo={r.get('yearAgoRevenue')}")
+                      except Exception as e:
+                          print(f"REVEST {tk} ERROR {e}")
                   elif qd == "chain":
                       t = yf.Ticker(tk)
                       for ex in t.options:

@@ -1,1 +1,93 @@
-{"ticker": "OSS", "news": [{"date": "2026-12-18", "headline": "OSS closes at $6.23, up about 27% in the week of the Novi Space deal", "source": "StockAnalysis (price data)", "url": "https://stockanalysis.com/stocks/oss/history/", "summary": "OSS rose 2.1% on December 18 to $6.23, its highest close since October 28, up from $4.92 the Friday before the Novi Space deal. The biggest step was a 14.8% jump on December 15; a spike to $6.48 on December 17 faded to a $6.10 close."}, {"date": "2026-12-15", "headline": "Roth, Lake Street and A.G.P. keep Buy ratings after the Novi Space deal, targets $14-15", "source": "Streetwise Reports", "url": "https://www.newsbreak.com/streetwise-reports-390818212/5072297664256-rugged-ai-computer-maker-heads-to-space-in-us-32m-deal", "summary": "Roth and Lake Street both kept $15 targets, while A.G.P. trimmed its target to $14 from $16 to reflect about 3.6M new shares. Lake Street lifted its 2027 revenue estimate to $66M from $54M and adjusted EBITDA to $4.5M from $1.5M; Roth cites $10.8M of funded backlog coming with Novi."}, {"date": "2026-12-14", "headline": "One Stop Systems Acquires Novi Space, Guides to at Least 50% Revenue Growth in 2027", "source": "SEC 8-K / GlobeNewswire", "url": "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-ex99_1.htm", "summary": "OSS bought space-computing firm Novi Space for a ~$32M base price ($19M cash plus ~2.6M shares), with up to $18M more in earnouts that require positive EBITDA. Novi expects about $8.0M in 2026 sales at a ~40% gross margin and ~$0.7M adjusted EBITDA, so OSS is paying roughly 4x sales. OSS also guided to at least 50% revenue growth in 2027 (20-25% organic) and $4.5-5.0M adjusted EBITDA, excluding potential transformative opportunities it says it is pursuing."}, {"date": "2026-12-14", "headline": "One Stop Systems dropped from the Russell 3000 and Russell 2000", "source": "MarketScreener / FTSE Russell", "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-deletions-20261211.pdf", "summary": "Index notices on December 14 confirm that OSS has left the Russell 3000 and Russell 2000, only six months after joining in June. The removal had been on FTSE Russell's deletion lists since Nov 13, so much of the index-fund selling may already have happened; it reflects index rules, not a change in the business."}, {"date": "2026-12-09", "headline": "One Stop Systems Announces Collaboration with Panmnesia to Develop Advanced AI Data Center Solutions", "source": "GlobeNewswire / The Register / Businesskorea", "url": "https://www.globenewswire.com/news-release/2026/12/09/3418127/0/en/one-stop-systems-announces-collaboration-with-panmnesia-to-develop-advanced-ai-data-center-solutions.html", "summary": "OSS and Korean CXL specialist Panmnesia will co-develop a CXL switch tray that links AI accelerators and pooled, network-attached memory across a full data-center rack, pairing Panmnesia's PCIe 6 / CXL 3.2 fabric-switch silicon with OSS's PCIe Gen 6 system designs. No financial terms or launch date were disclosed, but trade press picked it up as a way to ease the AI memory crunch, and it gives OSS a foothold in rack-scale data-center hardware beyond its defense edge business."}, {"date": "2026-11-12", "headline": "OSS Receives 10th Order Since May 2025 from Leading Defense and Intelligence Contractor", "source": "GlobeNewswire", "url": "https://www.globenewswire.com/news-release/2026/11/12/3401516/0/en/oss-receives-10th-order-since-may-2025-from-leading-defense-and-intelligence-contractor.html", "summary": "OSS won a $1M follow-on order, its tenth since May 2025, from an unnamed defense and intelligence contractor for Gen 5 PCIe 4U short-depth servers used in a next-generation GNSS simulation platform. That brings cumulative program orders to nearly $6M, and OSS sees further order opportunities in 2027 and 2028."}, {"date": "2026-11-09", "headline": "OSS Awarded $2.75 Million Contract by U.S. Army for Tactical Ground Vehicle Compute Appliance", "source": "Investing News Network / company release", "url": "https://investingnews.com/oss-awarded-2-75-million-contract-by-u-s-army-to-develop-next-generation-compute-appliance-for-tactical-ground-vehicles/", "summary": "OSS won a $2.75M U.S. Army contract to develop a SOSA-aligned compute appliance for tactical ground vehicles, with working systems expected in the second half of 2027. The company says it positions OSS to compete for follow-on orders, though this is a development award, not a production contract."}], "catalysts": [{"when": "~2027-01-28", "label": "Resale registration for Novi Space shares", "detail": "Under the deal's registration rights and lock-up agreement, OSS must file a resale registration statement within 45 days of the Dec 14 close covering the ~2.6M closing shares and any earnout shares; it sets up eventual resale supply once lock-ups lapse.", "confirmed": true}, {"when": "~2027-03-14", "label": "Lock-up on Novi Space shares expires", "detail": "The ~2.6M shares issued to Novi's sellers are locked up for 90 days after the Dec 14 close; once the resale registration is effective they can reach the market.", "confirmed": true}, {"when": "2027-Q1", "label": "Q4/FY2026 results", "detail": "Expected around March 2027; date not announced. Watch whether ~40% FY2026 growth guidance is met, early Novi Space contribution, and whether the ATM is used.", "confirmed": false}, {"when": "2027-Q2", "label": "Novi CubeSat launch on SpaceX Transporter-21", "detail": "Per A.G.P., Novi plans to fly its Cyber-Hardened 3U CubeSat on the Transporter-21 rideshare in the second quarter of 2027, following four completed orbital missions; launch timing can slip.", "confirmed": false}, {"when": "2027", "label": "Novi Space integration and 2027 guidance", "detail": "First year with Novi consolidated: OSS guides to at least 50% revenue growth (20-25% organic), 35-45% gross margin and $4.5-5.0M adjusted EBITDA; up to $18M in earnouts depend on Novi's 2027-2029 revenue, gross profit and positive EBITDA.", "confirmed": true}, {"when": "2027-H2", "label": "Army vehicle compute appliance delivery", "detail": "OSS expects to deliver working systems under its $2.75M U.S. Army contract in the second half of 2027; follow-on production orders are possible but not guaranteed.", "confirmed": false}], "pulse": "OSS ended the week at $6.23, up about 27% from $4.92 before the Dec 14 Novi Space deal and its highest close since Oct 28. Roth, Lake Street and A.G.P. all kept Buy ratings with $14-15 targets, and the 2027 guide calls for at least 50% revenue growth (20-25% organic) and $4.5-5.0M adjusted EBITDA, before any of the larger transformative opportunities OSS says it is pursuing. Next to watch: the Novi share resale registration due by late January, the lock-up expiry in mid-March, possible use of the $50M ATM, and Q4 results around March 2027."}
+{
+ "ticker": "OSS",
+ "news": [
+  {
+   "date": "2026-12-21",
+   "headline": "OSS holds near $6.20 after the Novi Space rally",
+   "source": "StockAnalysis (price data)",
+   "url": "https://stockanalysis.com/stocks/oss/history/",
+   "summary": "OSS eased 0.7% on December 21 to $6.19 on about 0.63M shares, after touching $6.47 intraday, keeping most of the roughly 27% gain from $4.92 before the December 14 Novi Space deal. No new company announcements since the acquisition week."
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Roth, Lake Street and A.G.P. keep Buy ratings after the Novi Space deal, targets $14-15",
+   "source": "Streetwise Reports",
+   "url": "https://www.newsbreak.com/streetwise-reports-390818212/5072297664256-rugged-ai-computer-maker-heads-to-space-in-us-32m-deal",
+   "summary": "Roth and Lake Street both kept $15 targets, while A.G.P. trimmed its target to $14 from $16 to reflect about 3.6M new shares. Lake Street lifted its 2027 revenue estimate to $66M from $54M and adjusted EBITDA to $4.5M from $1.5M; Roth cites $10.8M of funded backlog coming with Novi."
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "One Stop Systems Acquires Novi Space, Guides to at Least 50% Revenue Growth in 2027",
+   "source": "SEC 8-K / GlobeNewswire",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001394056/000119312526495266/oss-ex99_1.htm",
+   "summary": "OSS bought space-computing firm Novi Space for a ~$32M base price ($19M cash plus ~2.6M shares), with up to $18M more in earnouts that require positive EBITDA. Novi expects about $8.0M in 2026 sales at a ~40% gross margin and ~$0.7M adjusted EBITDA, so OSS is paying roughly 4x sales. OSS also guided to at least 50% revenue growth in 2027 (20-25% organic) and $4.5-5.0M adjusted EBITDA, excluding potential transformative opportunities it says it is pursuing."
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "One Stop Systems dropped from the Russell 3000 and Russell 2000",
+   "source": "MarketScreener / FTSE Russell",
+   "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-deletions-20261211.pdf",
+   "summary": "Index notices on December 14 confirm that OSS has left the Russell 3000 and Russell 2000, only six months after joining in June. The removal had been on FTSE Russell's deletion lists since Nov 13, so much of the index-fund selling may already have happened; it reflects index rules, not a change in the business."
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "One Stop Systems Announces Collaboration with Panmnesia to Develop Advanced AI Data Center Solutions",
+   "source": "GlobeNewswire / The Register / Businesskorea",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418127/0/en/one-stop-systems-announces-collaboration-with-panmnesia-to-develop-advanced-ai-data-center-solutions.html",
+   "summary": "OSS and Korean CXL specialist Panmnesia will co-develop a CXL switch tray that links AI accelerators and pooled, network-attached memory across a full data-center rack, pairing Panmnesia's PCIe 6 / CXL 3.2 fabric-switch silicon with OSS's PCIe Gen 6 system designs. No financial terms or launch date were disclosed, but trade press picked it up as a way to ease the AI memory crunch, and it gives OSS a foothold in rack-scale data-center hardware beyond its defense edge business."
+  },
+  {
+   "date": "2026-11-12",
+   "headline": "OSS Receives 10th Order Since May 2025 from Leading Defense and Intelligence Contractor",
+   "source": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/11/12/3401516/0/en/oss-receives-10th-order-since-may-2025-from-leading-defense-and-intelligence-contractor.html",
+   "summary": "OSS won a $1M follow-on order, its tenth since May 2025, from an unnamed defense and intelligence contractor for Gen 5 PCIe 4U short-depth servers used in a next-generation GNSS simulation platform. That brings cumulative program orders to nearly $6M, and OSS sees further order opportunities in 2027 and 2028."
+  },
+  {
+   "date": "2026-11-09",
+   "headline": "OSS Awarded $2.75 Million Contract by U.S. Army for Tactical Ground Vehicle Compute Appliance",
+   "source": "Investing News Network / company release",
+   "url": "https://investingnews.com/oss-awarded-2-75-million-contract-by-u-s-army-to-develop-next-generation-compute-appliance-for-tactical-ground-vehicles/",
+   "summary": "OSS won a $2.75M U.S. Army contract to develop a SOSA-aligned compute appliance for tactical ground vehicles, with working systems expected in the second half of 2027. The company says it positions OSS to compete for follow-on orders, though this is a development award, not a production contract."
+  }
+ ],
+ "catalysts": [
+  {
+   "when": "~2027-01-28",
+   "label": "Resale registration for Novi Space shares",
+   "detail": "Under the deal's registration rights and lock-up agreement, OSS must file a resale registration statement within 45 days of the Dec 14 close covering the ~2.6M closing shares and any earnout shares; it sets up eventual resale supply once lock-ups lapse.",
+   "confirmed": true
+  },
+  {
+   "when": "~2027-03-14",
+   "label": "Lock-up on Novi Space shares expires",
+   "detail": "The ~2.6M shares issued to Novi's sellers are locked up for 90 days after the Dec 14 close; once the resale registration is effective they can reach the market.",
+   "confirmed": true
+  },
+  {
+   "when": "2027-Q1",
+   "label": "Q4/FY2026 results",
+   "detail": "Expected around March 2027; date not announced. Watch whether ~40% FY2026 growth guidance is met, early Novi Space contribution, and whether the ATM is used.",
+   "confirmed": false
+  },
+  {
+   "when": "2027-Q2",
+   "label": "Novi CubeSat launch on SpaceX Transporter-21",
+   "detail": "Per A.G.P., Novi plans to fly its Cyber-Hardened 3U CubeSat on the Transporter-21 rideshare in the second quarter of 2027, following four completed orbital missions; launch timing can slip.",
+   "confirmed": false
+  },
+  {
+   "when": "2027",
+   "label": "Novi Space integration and 2027 guidance",
+   "detail": "First year with Novi consolidated: OSS guides to at least 50% revenue growth (20-25% organic), 35-45% gross margin and $4.5-5.0M adjusted EBITDA; up to $18M in earnouts depend on Novi's 2027-2029 revenue, gross profit and positive EBITDA.",
+   "confirmed": true
+  },
+  {
+   "when": "2027-H2",
+   "label": "Army vehicle compute appliance delivery",
+   "detail": "OSS expects to deliver working systems under its $2.75M U.S. Army contract in the second half of 2027; follow-on production orders are possible but not guaranteed.",
+   "confirmed": false
+  }
+ ],
+ "pulse": "OSS closed at $6.19 on Dec 21, holding most of the ~27% rally from $4.92 before the Dec 14 Novi Space deal, with no new company news since. Roth, Lake Street and A.G.P. all kept Buy ratings with $14-15 targets, and the 2027 guide calls for at least 50% revenue growth (20-25% organic) and $4.5-5.0M adjusted EBITDA, before any of the larger transformative opportunities OSS says it is pursuing. Next to watch: the Novi share resale registration due by late January, the lock-up expiry in mid-March, possible use of the $50M ATM, and Q4 results around March 2027."
+}

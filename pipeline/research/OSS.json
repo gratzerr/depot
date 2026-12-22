@@ -2,11 +2,11 @@
  "ticker": "OSS",
  "news": [
   {
-   "date": "2026-12-21",
-   "headline": "OSS holds near $6.20 after the Novi Space rally",
-   "source": "StockAnalysis (price data)",
-   "url": "https://stockanalysis.com/stocks/oss/history/",
-   "summary": "OSS eased 0.7% on December 21 to $6.19 on about 0.63M shares, after touching $6.47 intraday, keeping most of the roughly 27% gain from $4.92 before the December 14 Novi Space deal. No new company announcements since the acquisition week."
+   "date": "2026-12-22",
+   "headline": "OSS recovers from an early dip to close at $6.25",
+   "source": "Yahoo Finance (price data)",
+   "url": "https://finance.yahoo.com/quote/OSS/history/",
+   "summary": "OSS opened lower at $5.98 and fell as far as $5.85 on December 22, then recovered to close up about 1% at $6.25 on roughly 0.76M shares. That keeps it about 27% above the $4.92 close before the December 14 Novi Space deal; no new company press release or SEC filing has appeared since the deal."
   },
   {
    "date": "2026-12-15",
@@ -89,5 +89,5 @@
    "confirmed": false
   }
  ],
- "pulse": "OSS closed at $6.19 on Dec 21, holding most of the ~27% rally from $4.92 before the Dec 14 Novi Space deal, with no new company news since. Roth, Lake Street and A.G.P. all kept Buy ratings with $14-15 targets, and the 2027 guide calls for at least 50% revenue growth (20-25% organic) and $4.5-5.0M adjusted EBITDA, before any of the larger transformative opportunities OSS says it is pursuing. Next to watch: the Novi share resale registration due by late January, the lock-up expiry in mid-March, possible use of the $50M ATM, and Q4 results, estimated for around March 17, 2027 (unconfirmed), against unchanged FY2026 guidance of ~40% revenue growth."
+ "pulse": "OSS closed at $6.25 on Dec 22 after an intraday dip to $5.85, about 27% above its $4.92 close before the Dec 14 Novi Space deal, with no new company news since. Roth, Lake Street and A.G.P. all kept Buy ratings with $14-15 targets, and the 2027 guide calls for at least 50% revenue growth (20-25% organic) and $4.5-5.0M adjusted EBITDA, before any of the larger transformative opportunities OSS says it is pursuing. Next to watch: the Novi share resale registration due by late January, the lock-up expiry in mid-March, possible use of the $50M ATM, and Q4 results, estimated for around March 17, 2027 (unconfirmed), against unchanged FY2026 guidance of ~40% revenue growth."
 }

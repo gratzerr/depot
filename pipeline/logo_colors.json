@@ -63,6 +63,11 @@
  "ABVX270319C00120000": {
   "src": "https://assets.parqet.com/logos/symbol/ABVX270319C00120000?format=png&size=64"
  },
+ "ACOG": {
+  "d": "hsl(206 66% 71%)",
+  "l": "hsl(206 60% 31%)",
+  "src": "https://assets.parqet.com/logos/isin/CA02074J5017?format=png&size=64"
+ },
  "ADBE": {
   "d": "hsl(4 85% 71%)",
   "l": "hsl(4 72% 31%)",
@@ -492,6 +497,9 @@
   "d": "hsl(206 85% 71%)",
   "l": "hsl(206 72% 31%)",
   "src": "file:OSS.png:30419"
+ },
+ "OSS280121C00005000": {
+  "src": "https://assets.parqet.com/logos/symbol/OSS280121C00005000?format=png&size=64"
  },
  "PALI": {
   "d": "hsl(357 84% 71%)",

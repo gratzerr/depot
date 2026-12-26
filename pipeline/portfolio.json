@@ -16,38 +16,56 @@
    "price": 0
   },
   {
-   "pid": "pp_OSS",
-   "ticker": "OSS",
-   "name": "One Stop Systems Inc",
+   "pid": "pp_CLPT",
+   "ticker": "CLPT",
+   "name": "Clearpoint Neuro Inc",
    "assetType": "security",
    "thesis": "",
-   "ySym": "OSS",
-   "gquery": "One Stop Systems Inc",
+   "ySym": "CLPT",
+   "gquery": "Clearpoint Neuro Inc",
    "links": {
-    "stocktwits": "https://stocktwits.com/symbol/OSS",
-    "x": "https://x.com/search?q=%24OSS&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=OSS"
+    "stocktwits": "https://stocktwits.com/symbol/CLPT",
+    "x": "https://x.com/search?q=%24CLPT&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=CLPT"
    },
    "shares": 0,
    "price": 0,
    "value": 0
   },
   {
-   "pid": "pp_OSS280121C00005000",
-   "ticker": "OSS",
-   "assetType": "option",
-   "name": "OSS — Jan-2028 $5 Call",
+   "pid": "pp_ACOG",
+   "ticker": "ACOG",
+   "name": "Alpha Cognition Inc",
+   "assetType": "security",
    "thesis": "",
-   "gquery": "OSS",
+   "ySym": "ACOG",
+   "gquery": "Alpha Cognition Inc",
    "links": {
-    "stocktwits": "https://stocktwits.com/symbol/OSS",
-    "x": "https://x.com/search?q=%24OSS&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=OSS"
+    "stocktwits": "https://stocktwits.com/symbol/ACOG",
+    "x": "https://x.com/search?q=%24ACOG&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=ACOG"
    },
-   "occ": "OSS280121C00005000",
    "shares": 0,
    "price": 0,
    "value": 0
+  },
+  {
+   "pid": "pp_CRWV",
+   "ticker": "CRWV",
+   "name": "Coreweave Inc-Cl A",
+   "assetType": "security",
+   "thesis": "",
+   "ySym": "CRWV",
+   "gquery": "Coreweave Inc-Cl A",
+   "links": {
+    "stocktwits": "https://stocktwits.com/symbol/CRWV",
+    "x": "https://x.com/search?q=%24CRWV&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=CRWV"
+   },
+   "shares": 0,
+   "price": 0,
+   "value": 0,
+   "short": true
   }
  ]
 }

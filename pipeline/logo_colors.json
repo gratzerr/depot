@@ -64,9 +64,9 @@
   "src": "https://assets.parqet.com/logos/symbol/ABVX270319C00120000?format=png&size=64"
  },
  "ACOG": {
-  "d": "hsl(206 66% 71%)",
-  "l": "hsl(206 60% 31%)",
-  "src": "https://assets.parqet.com/logos/isin/CA02074J5017?format=png&size=64"
+  "d": "hsl(219 46% 71%)",
+  "l": "hsl(219 42% 31%)",
+  "src": "file:ACOG.png:13295"
  },
  "ADBE": {
   "d": "hsl(4 85% 71%)",
@@ -198,9 +198,9 @@
   "src": "https://assets.parqet.com/logos/isin/US1725731079?format=png&size=64"
  },
  "CRWV": {
-  "d": "hsl(232 82% 71%)",
+  "d": "hsl(232 85% 71%)",
   "l": "hsl(232 72% 31%)",
-  "src": "https://assets.parqet.com/logos/isin/US21873S1087?format=png&size=64"
+  "src": "file:CRWV.png:4383"
  },
  "DAP.F": {
   "d": "hsl(259 85% 71%)",

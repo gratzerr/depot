@@ -105,9 +105,9 @@
   "src": "https://assets.parqet.com/logos/isin/US04650F1012?format=png&size=64"
  },
  "AVR": {
-  "d": "hsl(213 85% 71%)",
+  "d": "hsl(213 80% 71%)",
   "l": "hsl(213 72% 31%)",
-  "src": "https://assets.parqet.com/logos/isin/US03675P1021?format=png&size=64"
+  "src": "file:AVR.png:15183"
  },
  "AWK": {
   "d": "hsl(206 85% 71%)",
@@ -405,7 +405,7 @@
  "MRNA": {
   "d": "hsl(351 85% 71%)",
   "l": "hsl(351 72% 31%)",
-  "src": "https://assets.parqet.com/logos/isin/US60770K1079?format=png&size=64"
+  "src": "file:MRNA.png:4446"
  },
  "MSCI": {
   "d": "hsl(232 84% 71%)",
@@ -738,9 +738,9 @@
   "src": "https://assets.parqet.com/logos/isin/US9224751084?format=png&size=64"
  },
  "VERA": {
-  "d": "hsl(215 35% 74%)",
-  "l": "hsl(215 30% 32%)",
-  "src": "https://assets.parqet.com/logos/isin/US92337R1014?format=png&size=64"
+  "d": "hsl(227 85% 71%)",
+  "l": "hsl(227 72% 31%)",
+  "src": "file:VERA.png:9454"
  },
  "VICI": {
   "d": "hsl(215 35% 74%)",

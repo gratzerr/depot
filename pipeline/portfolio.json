@@ -50,6 +50,40 @@
    "value": 0
   },
   {
+   "pid": "pp_VERA",
+   "ticker": "VERA",
+   "name": "Vera Therapeutics Inc",
+   "assetType": "security",
+   "thesis": "",
+   "ySym": "VERA",
+   "gquery": "Vera Therapeutics Inc",
+   "links": {
+    "stocktwits": "https://stocktwits.com/symbol/VERA",
+    "x": "https://x.com/search?q=%24VERA&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=VERA"
+   },
+   "shares": 0,
+   "price": 0,
+   "value": 0
+  },
+  {
+   "pid": "pp_AVR",
+   "ticker": "AVR",
+   "name": "Anteris Technologies Global",
+   "assetType": "security",
+   "thesis": "",
+   "ySym": "AVR",
+   "gquery": "Anteris Technologies Global",
+   "links": {
+    "stocktwits": "https://stocktwits.com/symbol/AVR",
+    "x": "https://x.com/search?q=%24AVR&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=AVR"
+   },
+   "shares": 0,
+   "price": 0,
+   "value": 0
+  },
+  {
    "pid": "pp_CRWV",
    "ticker": "CRWV",
    "name": "Coreweave Inc-Cl A",
@@ -61,6 +95,24 @@
     "stocktwits": "https://stocktwits.com/symbol/CRWV",
     "x": "https://x.com/search?q=%24CRWV&f=live",
     "finviz": "https://finviz.com/quote.ashx?t=CRWV"
+   },
+   "shares": 0,
+   "price": 0,
+   "value": 0,
+   "short": true
+  },
+  {
+   "pid": "pp_MRNA",
+   "ticker": "MRNA",
+   "name": "Moderna Inc",
+   "assetType": "security",
+   "thesis": "",
+   "ySym": "MRNA",
+   "gquery": "Moderna Inc",
+   "links": {
+    "stocktwits": "https://stocktwits.com/symbol/MRNA",
+    "x": "https://x.com/search?q=%24MRNA&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=MRNA"
    },
    "shares": 0,
    "price": 0,

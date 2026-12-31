@@ -16,17 +16,17 @@
    "price": 0
   },
   {
-   "pid": "pp_CLPT",
-   "ticker": "CLPT",
-   "name": "Clearpoint Neuro Inc",
+   "pid": "pp_VERA",
+   "ticker": "VERA",
+   "name": "Vera Therapeutics Inc",
    "assetType": "security",
    "thesis": "",
-   "ySym": "CLPT",
-   "gquery": "Clearpoint Neuro Inc",
+   "ySym": "VERA",
+   "gquery": "Vera Therapeutics Inc",
    "links": {
-    "stocktwits": "https://stocktwits.com/symbol/CLPT",
-    "x": "https://x.com/search?q=%24CLPT&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=CLPT"
+    "stocktwits": "https://stocktwits.com/symbol/VERA",
+    "x": "https://x.com/search?q=%24VERA&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=VERA"
    },
    "shares": 0,
    "price": 0,
@@ -50,17 +50,34 @@
    "value": 0
   },
   {
-   "pid": "pp_VERA",
-   "ticker": "VERA",
-   "name": "Vera Therapeutics Inc",
+   "pid": "pp_QURE",
+   "ticker": "QURE",
+   "name": "Uniqure Nv",
    "assetType": "security",
    "thesis": "",
-   "ySym": "VERA",
-   "gquery": "Vera Therapeutics Inc",
+   "ySym": "QURE",
+   "gquery": "Uniqure Nv",
    "links": {
-    "stocktwits": "https://stocktwits.com/symbol/VERA",
-    "x": "https://x.com/search?q=%24VERA&f=live",
-    "finviz": "https://finviz.com/quote.ashx?t=VERA"
+    "stocktwits": "https://stocktwits.com/symbol/QURE",
+    "x": "https://x.com/search?q=%24QURE&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=QURE"
+   },
+   "shares": 0,
+   "price": 0,
+   "value": 0
+  },
+  {
+   "pid": "pp_KURA",
+   "ticker": "KURA",
+   "name": "Kura Oncology Inc",
+   "assetType": "security",
+   "thesis": "",
+   "ySym": "KURA",
+   "gquery": "Kura Oncology Inc",
+   "links": {
+    "stocktwits": "https://stocktwits.com/symbol/KURA",
+    "x": "https://x.com/search?q=%24KURA&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=KURA"
    },
    "shares": 0,
    "price": 0,
@@ -78,6 +95,23 @@
     "stocktwits": "https://stocktwits.com/symbol/AVR",
     "x": "https://x.com/search?q=%24AVR&f=live",
     "finviz": "https://finviz.com/quote.ashx?t=AVR"
+   },
+   "shares": 0,
+   "price": 0,
+   "value": 0
+  },
+  {
+   "pid": "pp_VSTM",
+   "ticker": "VSTM",
+   "name": "Verastem Inc",
+   "assetType": "security",
+   "thesis": "",
+   "ySym": "VSTM",
+   "gquery": "Verastem Inc",
+   "links": {
+    "stocktwits": "https://stocktwits.com/symbol/VSTM",
+    "x": "https://x.com/search?q=%24VSTM&f=live",
+    "finviz": "https://finviz.com/quote.ashx?t=VSTM"
    },
    "shares": 0,
    "price": 0,
